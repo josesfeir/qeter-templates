@@ -8,7 +8,7 @@ This is the official repository for the Dokploy Open Source Templates.
 1. Fork the repository
 2. Create a new branch
 3. Add the template to the `blueprints` folder (`docker-compose.yml`, `template.toml`)
-4. Add the template metadata (name, description, version, logo, links, tags) in a `meta.json` file inside your template folder (`blueprints/<id>/meta.json`) — do NOT create or edit a root-level `meta.json`, it is generated at build time
+4. Add the template metadata (name, description, version, logo, links, tags) in a `meta.json` file inside your template folder (`blueprints/<id>/meta.json`) — do NOT edit the root `meta.json` by hand: regenerate it with `node build-scripts/generate-meta.js --output meta.json` (Qeter reads it straight from GitHub)
 5. Add the logo to the template folder
 6. Commit and push your changes
 7. Create a pull request (PR)

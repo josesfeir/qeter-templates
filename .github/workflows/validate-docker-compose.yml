@@ -3,7 +3,7 @@ name: Validate Docker Compose Files
 on:
   pull_request:
     branches:
-      - canary
+      - main
     paths:
       - 'blueprints/**/docker-compose.yml'
       - 'blueprints/**/template.toml'
