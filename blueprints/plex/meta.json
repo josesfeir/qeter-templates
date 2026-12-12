@@ -1,0 +1,19 @@
+{
+  "id": "plex",
+  "name": "Plex",
+  "version": "1.43.5.11079-b3b13e506-ls332",
+  "description": "Plex organizes video, music and photos from personal media libraries and streams them to smart TVs, streaming boxes and mobile devices.",
+  "logo": "plex.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.linuxserver.io/images/docker-plex/",
+    "docs": "https://docs.linuxserver.io/images/docker-plex/"
+  },
+  "tags": [
+    "media",
+    "server",
+    "movies",
+    "tv",
+    "music"
+  ]
+}

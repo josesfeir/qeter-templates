@@ -1,0 +1,16 @@
+{
+  "id": "freshrss-with-mysql",
+  "name": "Freshrss with Mysql",
+  "version": "1.30.4",
+  "description": "A free, self-hostable feed aggregator.",
+  "logo": "freshrss.png",
+  "links": {
+    "github": "",
+    "website": "https://freshrss.org/index.html",
+    "docs": "https://freshrss.org/index.html"
+  },
+  "tags": [
+    "rss",
+    "feed"
+  ]
+}

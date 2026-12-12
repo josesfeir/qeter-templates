@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_mariadb = "${password:32}"
+password_root = "${password:32}"
+user_mariadb = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "uptime-kuma"
+port = 3001
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MARIADB = "${password_mariadb}"
+SERVICE_PASSWORD_ROOT = "${password_root}"
+SERVICE_USER_MARIADB = "${user_mariadb}"

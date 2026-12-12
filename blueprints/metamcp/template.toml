@@ -1,0 +1,18 @@
+[variables]
+main_domain = "${domain}"
+password_auth = "${password:32}"
+password_postgres = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "app"
+port = 12008
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_AUTH = "${password_auth}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_URL_METAMCP = "https://${main_domain}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

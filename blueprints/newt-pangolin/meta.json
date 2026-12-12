@@ -1,0 +1,18 @@
+{
+  "id": "newt-pangolin",
+  "name": "Newt Pangolin",
+  "version": "1.20.0",
+  "description": "Pangolin tunnels your services to the internet so you can access anything from anywhere.",
+  "logo": "pangolin-logo.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.digpangolin.com/manage/sites/install-site",
+    "docs": "https://docs.digpangolin.com/manage/sites/install-site"
+  },
+  "tags": [
+    "wireguard",
+    "reverse-proxy",
+    "zero-trust-network-access",
+    "open source"
+  ]
+}

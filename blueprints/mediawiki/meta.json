@@ -1,0 +1,17 @@
+{
+  "id": "mediawiki",
+  "name": "Mediawiki",
+  "version": "1.46.2",
+  "description": "MediaWiki is a collaboration and documentation platform brought to you by a vibrant community.",
+  "logo": "mediawiki.ico",
+  "links": {
+    "github": "",
+    "website": "https://www.mediawiki.org",
+    "docs": "https://www.mediawiki.org"
+  },
+  "tags": [
+    "wiki",
+    "collaboration",
+    "documentation"
+  ]
+}

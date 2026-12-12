@@ -1,0 +1,28 @@
+[variables]
+main_domain = "${domain}"
+hex_githmac_64 = "${hash:64}"
+hex_relaykey_64 = "${hash:64}"
+password_minio = "${password:32}"
+password_postgres = "${password:32}"
+password_redis = "${password:32}"
+user_minio = "${username}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "buzz"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+RELAY_OWNER_PUBKEY = ""
+SERVICE_FQDN_BUZZ = "${main_domain}"
+SERVICE_HEX_64_GITHMAC = "${hex_githmac_64}"
+SERVICE_HEX_64_RELAYKEY = "${hex_relaykey_64}"
+SERVICE_PASSWORD_MINIO = "${password_minio}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_PASSWORD_REDIS = "${password_redis}"
+SERVICE_URL_BUZZ = "https://${main_domain}"
+SERVICE_USER_MINIO = "${user_minio}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

@@ -1,0 +1,13 @@
+# Imported from Coolify (Apache-2.0): templates/compose/whoogle.yaml
+services:
+  whoogle:
+    image: benbusby/whoogle-search:1.2.4
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:5000
+      interval: 2s
+      timeout: 10s
+      retries: 15

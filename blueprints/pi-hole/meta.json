@@ -1,0 +1,19 @@
+{
+  "id": "pi-hole",
+  "name": "Pi Hole",
+  "version": "2026.11.0",
+  "description": "Network-wide Ad Blocking",
+  "logo": "pihole.svg",
+  "links": {
+    "github": "",
+    "website": "https://pi-hole.net/",
+    "docs": "https://pi-hole.net/"
+  },
+  "tags": [
+    "ad-block",
+    "dns",
+    "sinkhole",
+    "ntp",
+    "dhcp"
+  ]
+}

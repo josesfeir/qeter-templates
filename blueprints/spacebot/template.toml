@@ -1,0 +1,20 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "spacebot"
+port = 19898
+host = "${main_domain}"
+
+[config.env]
+ANTHROPIC_API_KEY = ""
+BRAVE_SEARCH_API_KEY = ""
+DISCORD_BOT_TOKEN = ""
+OPENAI_API_KEY = ""
+OPENROUTER_API_KEY = ""
+SLACK_APP_TOKEN = ""
+SLACK_BOT_TOKEN = ""
+SPACEBOT_CHANNEL_MODEL = ""
+SPACEBOT_WORKER_MODEL = ""

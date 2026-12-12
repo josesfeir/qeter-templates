@@ -1,0 +1,20 @@
+{
+  "id": "n8n-with-postgres-worker-and-ai-assistant",
+  "name": "N8n with Postgres Worker and Ai Assistant",
+  "version": "2.38.7",
+  "description": "n8n with queue mode, workers, and n8n Assistant.",
+  "logo": "n8n.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-n8n-assistant",
+    "docs": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-n8n-assistant"
+  },
+  "tags": [
+    "n8n",
+    "workflow",
+    "automation",
+    "open",
+    "source",
+    "low"
+  ]
+}

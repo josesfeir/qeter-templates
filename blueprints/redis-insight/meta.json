@@ -1,0 +1,19 @@
+{
+  "id": "redis-insight",
+  "name": "Redis Insight",
+  "version": "2.70",
+  "description": "Redis Insight lets you do both GUI- and CLI-based interactions in a fully-featured desktop GUI client.",
+  "logo": "redisinsight.png",
+  "links": {
+    "github": "",
+    "website": "https://redis.io/docs/latest/operate/redisinsight/",
+    "docs": "https://redis.io/docs/latest/operate/redisinsight/"
+  },
+  "tags": [
+    "redis",
+    "gui",
+    "database",
+    "monitoring",
+    "analytics"
+  ]
+}

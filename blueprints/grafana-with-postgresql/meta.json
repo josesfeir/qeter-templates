@@ -1,0 +1,18 @@
+{
+  "id": "grafana-with-postgresql",
+  "name": "Grafana with Postgresql",
+  "version": "13.3.1",
+  "description": "Grafana is the open source analytics & monitoring solution for every database.",
+  "logo": "grafana.svg",
+  "links": {
+    "github": "",
+    "website": "https://grafana.com",
+    "docs": "https://grafana.com"
+  },
+  "tags": [
+    "grafana",
+    "analytics",
+    "monitoring",
+    "dashboard"
+  ]
+}

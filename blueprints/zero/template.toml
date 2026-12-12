@@ -1,0 +1,18 @@
+[variables]
+main_domain = "${domain}"
+password_admin_64 = "${password:64}"
+password_postgres_64 = "${password:64}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "zero"
+port = 4848
+host = "${main_domain}"
+
+[config.env]
+POSTGRES_DB = ""
+SERVICE_PASSWORD_64_ADMIN = "${password_admin_64}"
+SERVICE_PASSWORD_64_POSTGRES = "${password_postgres_64}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

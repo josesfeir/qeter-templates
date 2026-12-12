@@ -1,0 +1,38 @@
+[variables]
+main_domain = "${domain}"
+password_jwt = "${password:32}"
+password_mysql = "${password:32}"
+password_mysqlroot = "${password:32}"
+password_rustfs = "${password:32}"
+user_mysql = "${username}"
+user_rustfs = "${username}"
+backend_domain = "${domain}"
+rustfs_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "frontend"
+port = 8200
+host = "${main_domain}"
+
+[[config.domains]]
+serviceName = "backend"
+port = 8201
+host = "${backend_domain}"
+
+[[config.domains]]
+serviceName = "rustfs"
+port = 9000
+host = "${rustfs_domain}"
+
+[config.env]
+SERVICE_PASSWORD_JWT = "${password_jwt}"
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_PASSWORD_MYSQLROOT = "${password_mysqlroot}"
+SERVICE_PASSWORD_RUSTFS = "${password_rustfs}"
+SERVICE_URL_BACKEND = "https://${backend_domain}"
+SERVICE_URL_FRONTEND = "https://${main_domain}"
+SERVICE_URL_RUSTFS = "https://${rustfs_domain}"
+SERVICE_USER_MYSQL = "${user_mysql}"
+SERVICE_USER_RUSTFS = "${user_rustfs}"

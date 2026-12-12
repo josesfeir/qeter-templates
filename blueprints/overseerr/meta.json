@@ -1,0 +1,20 @@
+{
+  "id": "overseerr",
+  "name": "Overseerr",
+  "version": "v3.5.2",
+  "description": "Seerr (formerly Overseerr) is a request management and media discovery tool for Jellyfin, Plex, and Emby.",
+  "logo": "overseerr.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.seerr.dev/getting-started/docker",
+    "docs": "https://docs.seerr.dev/getting-started/docker"
+  },
+  "tags": [
+    "media",
+    "request",
+    "plex",
+    "jellyfin",
+    "emby",
+    "sonarr"
+  ]
+}

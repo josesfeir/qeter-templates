@@ -1,0 +1,18 @@
+{
+  "id": "directus-with-postgresql",
+  "name": "Directus with Postgresql",
+  "version": "12",
+  "description": "Directus wraps databases with a dynamic API, and provides an intuitive app for managing its content.",
+  "logo": "directus.svg",
+  "links": {
+    "github": "",
+    "website": "https://directus.io",
+    "docs": "https://directus.io"
+  },
+  "tags": [
+    "directus",
+    "cms",
+    "database",
+    "sql"
+  ]
+}

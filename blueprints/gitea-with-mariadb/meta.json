@@ -1,0 +1,20 @@
+{
+  "id": "gitea-with-mariadb",
+  "name": "Gitea with Mariadb",
+  "version": "28.4.0",
+  "description": "Gitea is a self-hosted, lightweight Git service, offering version control, collaboration, and code hosting.",
+  "logo": "gitea.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.gitea.com",
+    "docs": "https://docs.gitea.com"
+  },
+  "tags": [
+    "version control",
+    "collaboration",
+    "code",
+    "hosting",
+    "lightweight",
+    "mariadb"
+  ]
+}

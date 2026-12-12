@@ -1,0 +1,17 @@
+{
+  "id": "sequin",
+  "name": "Sequin",
+  "version": "v0.14.6",
+  "description": "The fastest Postgres change data capture",
+  "logo": "sequin.svg",
+  "links": {
+    "github": "",
+    "website": "https://sequinstream.com/docs/",
+    "docs": "https://sequinstream.com/docs/"
+  },
+  "tags": [
+    "postgres",
+    "sync",
+    "data"
+  ]
+}

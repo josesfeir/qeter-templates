@@ -1,0 +1,59 @@
+# Imported from Coolify (Apache-2.0): templates/compose/wordpress-with-openlitespeed.yaml
+services:
+  openlitespeed:
+    image: litespeedtech/openlitespeed:1.9.4-lsphp83
+    environment:
+    - TZ=${TZ:-UTC}
+    volumes:
+    - wordpress-files:/var/www/vhosts/localhost/html
+    depends_on:
+      wordpress-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -fsS
+      - http://127.0.0.1:80/wp-login.php
+      interval: 5s
+      timeout: 10s
+      retries: 20
+  wordpress-init:
+    image: wordpress:7.1-php8.3-fpm
+    user: 0:0
+    restart: 'no'
+    environment:
+    - WORDPRESS_DB_HOST=mariadb
+    - WORDPRESS_DB_NAME=${WORDPRESS_DB_NAME:-wordpress}
+    - WORDPRESS_DB_USER=$SERVICE_USER_WORDPRESS
+    - WORDPRESS_DB_PASSWORD=$SERVICE_PASSWORD_WORDPRESS
+    volumes:
+    - wordpress-files:/var/www/html
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    entrypoint: /bin/bash
+    command:
+    - -c
+    - "set -e\nif [ ! -f /var/www/html/wp-settings.php ]; then\n  cp -a /usr/src/wordpress/. /var/www/html/\nfi\nif [ ! -f /var/www/html/wp-config.php ]; then\n  cp /var/www/html/wp-config-sample.php /var/www/html/wp-config.php\n  sed -i \"s/database_name_here/$$WORDPRESS_DB_NAME/;s/username_here/$$WORDPRESS_DB_USER/;s/password_here/$$WORDPRESS_DB_PASSWORD/;s/localhost/$$WORDPRESS_DB_HOST/\" /var/www/html/wp-config.php\n  for KEY in AUTH_KEY SECURE_AUTH_KEY LOGGED_IN_KEY NONCE_KEY AUTH_SALT SECURE_AUTH_SALT LOGGED_IN_SALT NONCE_SALT; do\n    SALT=$$(head -c 64 /dev/urandom | base64 | tr -d '\\n/')\n    sed -i \"s|define( '$$KEY',.*|define( '$$KEY', '$$SALT' );|\" /var/www/html/wp-config.php\n  done\nfi\nchown -R 1000:1000 /var/www/html\n"
+  mariadb:
+    image: mariadb:11
+    environment:
+    - MARIADB_ROOT_PASSWORD=$SERVICE_PASSWORD_ROOT
+    - MARIADB_DATABASE=${WORDPRESS_DB_NAME:-wordpress}
+    - MARIADB_USER=$SERVICE_USER_WORDPRESS
+    - MARIADB_PASSWORD=$SERVICE_PASSWORD_WORDPRESS
+    volumes:
+    - mariadb-data:/var/lib/mysql
+    healthcheck:
+      test:
+      - CMD
+      - healthcheck.sh
+      - --connect
+      - --innodb_initialized
+      interval: 5s
+      timeout: 20s
+      retries: 15
+volumes:
+  wordpress-files: null
+  mariadb-data: null

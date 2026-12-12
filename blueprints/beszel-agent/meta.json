@@ -1,0 +1,19 @@
+{
+  "id": "beszel-agent",
+  "name": "Beszel Agent",
+  "version": "0.21.2",
+  "description": "Monitoring agent for Beszel",
+  "logo": "beszel.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.beszel.dev/guide/agent-installation",
+    "docs": "https://www.beszel.dev/guide/agent-installation"
+  },
+  "tags": [
+    "beszel",
+    "monitoring",
+    "server",
+    "stats",
+    "alerts"
+  ]
+}

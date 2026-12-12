@@ -1,0 +1,16 @@
+[variables]
+main_domain = "${domain}"
+password_postgres = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "martin"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_URL_MARTIN = "https://${main_domain}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

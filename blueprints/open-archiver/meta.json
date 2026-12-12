@@ -1,0 +1,18 @@
+{
+  "id": "open-archiver",
+  "name": "Open Archiver",
+  "version": "v0.6.2",
+  "description": "A self-hosted, open-source email archiving solution with full-text search capability.",
+  "logo": "openarchiver.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.openarchiver.com/",
+    "docs": "https://docs.openarchiver.com/"
+  },
+  "tags": [
+    "email archiving",
+    "email",
+    "compliance",
+    "search"
+  ]
+}

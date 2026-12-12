@@ -1,0 +1,6 @@
+[variables]
+
+[config]
+
+[config.env]
+GITEA_TOKEN = ""

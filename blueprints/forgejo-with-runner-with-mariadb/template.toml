@@ -1,0 +1,25 @@
+[variables]
+main_domain = "${domain}"
+hex_runner_64 = "${hash:64}"
+password_admin = "${password:32}"
+password_mysql = "${password:32}"
+password_mysqlroot = "${password:32}"
+user_admin = "${username}"
+user_mysql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "forgejo"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_FORGEJO = "${main_domain}"
+SERVICE_HEX_64_RUNNER = "${hex_runner_64}"
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_PASSWORD_MYSQLROOT = "${password_mysqlroot}"
+SERVICE_URL_FORGEJO = "https://${main_domain}"
+SERVICE_USER_ADMIN = "${user_admin}"
+SERVICE_USER_MYSQL = "${user_mysql}"

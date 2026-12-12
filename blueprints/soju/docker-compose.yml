@@ -1,0 +1,17 @@
+# Imported from Coolify (Apache-2.0): templates/compose/soju.yaml
+services:
+  soju:
+    image: codeberg.org/emersion/soju:v0.11.1
+    volumes:
+    - soju-db:/db
+    - soju-uploads:/uploads
+    - soju-run:/run/soju
+    - ../files/soju/config:/soju-config
+  gamja:
+    image: codeberg.org/emersion/gamja:latest
+    depends_on:
+    - soju
+volumes:
+  soju-db: null
+  soju-uploads: null
+  soju-run: null

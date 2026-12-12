@@ -1,0 +1,20 @@
+{
+  "id": "dograh",
+  "name": "Dograh",
+  "version": "pg17",
+  "description": "Dograh is an open-source, self-hostable voice AI platform (an alternative to Vapi/Retell) with a visual workflow builder, MCP support, and telephony integrations.",
+  "logo": "dograh.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.dograh.com",
+    "docs": "https://docs.dograh.com"
+  },
+  "tags": [
+    "ai",
+    "voice",
+    "voice-ai",
+    "agent",
+    "telephony",
+    "ivr"
+  ]
+}

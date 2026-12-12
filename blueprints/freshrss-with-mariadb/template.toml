@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_mariadb = "${password:32}"
+user_mariadb = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "freshrss"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MARIADB = "${password_mariadb}"
+SERVICE_USER_MARIADB = "${user_mariadb}"

@@ -1,0 +1,22 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "gamja"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+
+[[config.mounts]]
+filePath = "soju/config"
+content = '''
+db sqlite3 /db/main.db
+message-store db
+file-upload fs /uploads/
+listen irc+insecure://0.0.0.0:6667
+listen ws+insecure://0.0.0.0:80
+listen unix+admin:///run/soju/admin
+'''

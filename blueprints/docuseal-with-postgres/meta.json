@@ -1,0 +1,15 @@
+{
+  "id": "docuseal-with-postgres",
+  "name": "Docuseal with Postgres",
+  "version": "3.3.6",
+  "description": "Document Signing for Everyone free forever for individuals, extensible for businesses and developers. Open Source Alternative to DocuSign, PandaDoc and more.",
+  "logo": "docuseal.png",
+  "links": {
+    "github": "",
+    "website": "https://www.docuseal.co/",
+    "docs": "https://www.docuseal.co/"
+  },
+  "tags": [
+    "documentation"
+  ]
+}

@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_dbx = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "dbx"
+port = 4224
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_DBX = "${password_dbx}"

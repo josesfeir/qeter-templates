@@ -1,0 +1,23 @@
+[variables]
+main_domain = "${domain}"
+password_pocketid_64 = "${password:64}"
+password_postgresql = "${password:32}"
+user_postgresql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "pocket-id"
+port = 1411
+host = "${main_domain}"
+
+[config.env]
+MAXMIND_LICENSE_KEY = ""
+SERVICE_PASSWORD_64_POCKETID = "${password_pocketid_64}"
+SERVICE_PASSWORD_POSTGRESQL = "${password_postgresql}"
+SERVICE_URL_POCKETID = "https://${main_domain}"
+SERVICE_USER_POSTGRESQL = "${user_postgresql}"
+SMTP_FROM = ""
+SMTP_HOST = ""
+SMTP_PASSWORD = ""
+SMTP_USER = ""

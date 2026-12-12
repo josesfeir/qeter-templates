@@ -1,0 +1,11 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "jupyter-notebook-python"
+port = 8888
+host = "${main_domain}"
+
+[config.env]

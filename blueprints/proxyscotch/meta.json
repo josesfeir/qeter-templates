@@ -1,0 +1,17 @@
+{
+  "id": "proxyscotch",
+  "name": "Proxyscotch",
+  "version": "v0.1.4",
+  "description": "A simple proxy server created for https://hoppscotch.io - CORS proxy",
+  "logo": "hoppscotch.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/hoppscotch/proxyscotch",
+    "docs": "https://github.com/hoppscotch/proxyscotch"
+  },
+  "tags": [
+    "proxy",
+    "hoppscotch",
+    "cors"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gowa",
+  "name": "Gowa",
+  "version": "v9.9.0",
+  "description": "Golang WhatsApp - Built with Go for efficient memory use",
+  "logo": "gowa.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+    "docs": "https://github.com/aldinokemal/go-whatsapp-web-multidevice"
+  },
+  "tags": [
+    "whatsapp",
+    "golang",
+    "multidevice",
+    "api",
+    "go-whatsapp"
+  ]
+}

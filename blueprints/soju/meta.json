@@ -1,0 +1,19 @@
+{
+  "id": "soju",
+  "name": "Soju",
+  "version": "v0.11.1",
+  "description": "A user-friendly IRC bouncer with a modern web interface",
+  "logo": "soju.svg",
+  "links": {
+    "github": "",
+    "website": "https://soju.im/",
+    "docs": "https://soju.im/"
+  },
+  "tags": [
+    "irc",
+    "bouncer",
+    "chat",
+    "messaging",
+    "relay"
+  ]
+}

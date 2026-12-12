@@ -1,0 +1,20 @@
+{
+  "id": "rivet-engine",
+  "name": "Rivet Engine",
+  "version": "3.1.1",
+  "description": "Build and scale stateful workloads with long-lived processes",
+  "logo": "rivet.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.rivet.dev/docs",
+    "docs": "https://www.rivet.dev/docs"
+  },
+  "tags": [
+    "stateful",
+    "actors",
+    "realtime",
+    "backend",
+    "serverless",
+    "postgresql"
+  ]
+}

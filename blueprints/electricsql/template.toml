@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_electric_64 = "${password:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "electric"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_64_ELECTRIC = "${password_electric_64}"

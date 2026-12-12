@@ -1,0 +1,19 @@
+{
+  "id": "wordpress-with-mysql",
+  "name": "Wordpress with Mysql",
+  "version": "7.1.4",
+  "description": "WordPress is open source software you can use to create a beautiful website, blog, or app.",
+  "logo": "wordpress.svg",
+  "links": {
+    "github": "",
+    "website": "https://wordpress.org",
+    "docs": "https://wordpress.org"
+  },
+  "tags": [
+    "cms",
+    "blog",
+    "content",
+    "management",
+    "mysql"
+  ]
+}

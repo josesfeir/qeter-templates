@@ -1,0 +1,20 @@
+{
+  "id": "metamcp",
+  "name": "Metamcp",
+  "version": "2.4",
+  "description": "MCP Aggregator, Orchestrator, Middleware, Gateway in one app",
+  "logo": "metamcp.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/metatool-ai/metamcp",
+    "docs": "https://github.com/metatool-ai/metamcp"
+  },
+  "tags": [
+    "mcp",
+    "ai",
+    "sse",
+    "aggregator",
+    "orchestrator",
+    "middleware"
+  ]
+}

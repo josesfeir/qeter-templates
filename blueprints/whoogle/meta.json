@@ -1,0 +1,16 @@
+{
+  "id": "whoogle",
+  "name": "Whoogle",
+  "version": "1.2.4",
+  "description": "Whoogle is a self-hosted, privacy-focused search engine front-end for accessing Google search results without tracking and data collection.",
+  "logo": "whoogle.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/benbusby/whoogle-search",
+    "docs": "https://github.com/benbusby/whoogle-search"
+  },
+  "tags": [
+    "privacy",
+    "search engine"
+  ]
+}

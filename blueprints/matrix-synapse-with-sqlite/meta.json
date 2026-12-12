@@ -1,0 +1,20 @@
+{
+  "id": "matrix-synapse-with-sqlite",
+  "name": "Matrix Synapse with Sqlite",
+  "version": "v1.165.0",
+  "description": "Chat securely with your family, friends, community, or build great apps with Matrix!",
+  "logo": "matrix.svg",
+  "links": {
+    "github": "",
+    "website": "https://element-hq.github.io/synapse/latest/welcome_and_overview.html",
+    "docs": "https://element-hq.github.io/synapse/latest/welcome_and_overview.html"
+  },
+  "tags": [
+    "chat",
+    "slack",
+    "discord",
+    "voip",
+    "video",
+    "call"
+  ]
+}

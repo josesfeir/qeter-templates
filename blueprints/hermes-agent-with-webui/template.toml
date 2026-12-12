@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_hermesapi_64 = "${password:64}"
+password_hermeswebui = "${password:32}"
+user_hermeswebui = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "hermes-webui"
+port = 8787
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_64_HERMESAPI = "${password_hermesapi_64}"
+SERVICE_PASSWORD_HERMESWEBUI = "${password_hermeswebui}"
+SERVICE_USER_HERMESWEBUI = "${user_hermeswebui}"

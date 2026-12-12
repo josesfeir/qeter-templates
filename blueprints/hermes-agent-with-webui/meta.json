@@ -1,0 +1,20 @@
+{
+  "id": "hermes-agent-with-webui",
+  "name": "Hermes Agent with Webui",
+  "version": "v2026.9.24",
+  "description": "Hermes Agent - autonomous AI agent with persistent memory, scheduling, and a self-hosted web chat UI.",
+  "logo": "hermes-agent.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/nesquena/hermes-webui",
+    "docs": "https://github.com/nesquena/hermes-webui"
+  },
+  "tags": [
+    "ai",
+    "agent",
+    "llm",
+    "chatbot",
+    "hermes",
+    "openrouter"
+  ]
+}

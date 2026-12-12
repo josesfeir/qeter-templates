@@ -1,0 +1,19 @@
+{
+  "id": "simstudio",
+  "name": "Simstudio",
+  "version": "v0.9.66",
+  "description": "Open source platform for building and running AI agents.",
+  "logo": "simstudio.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.sim.ai",
+    "docs": "https://docs.sim.ai"
+  },
+  "tags": [
+    "ai",
+    "agents",
+    "automation",
+    "workflows",
+    "postgresql"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "kuzzle",
+  "name": "Kuzzle",
+  "version": "8-alpine",
+  "description": "Kuzzle is a generic backend offering the basic building blocks common to every application.",
+  "logo": "kuzzle.png",
+  "links": {
+    "github": "",
+    "website": "https://kuzzle.io",
+    "docs": "https://kuzzle.io"
+  },
+  "tags": [
+    "backend",
+    "api",
+    "realtime",
+    "websocket",
+    "mqtt",
+    "rest"
+  ]
+}

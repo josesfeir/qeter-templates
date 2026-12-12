@@ -1,0 +1,18 @@
+{
+  "id": "jupyter-notebook-python",
+  "name": "Jupyter Notebook Python",
+  "version": "2026-11-16",
+  "description": "Jupyter Notebook is an open-source web application that allows you to create and share documents that contain live code, equations, visualizations, and narrative text.",
+  "logo": "jupyter.svg",
+  "links": {
+    "github": "",
+    "website": "https://jupyter.org/",
+    "docs": "https://jupyter.org/"
+  },
+  "tags": [
+    "notebook",
+    "python",
+    "data",
+    "analysis"
+  ]
+}

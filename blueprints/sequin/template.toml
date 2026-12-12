@@ -1,0 +1,20 @@
+[variables]
+main_domain = "${domain}"
+password_postgres = "${password:32}"
+realbase64_secretkey_64 = "${base64:48}"
+realbase64_vaultkey = "${base64:24}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "sequin"
+port = 7376
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_SEQUIN = "${main_domain}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_REALBASE64_64_SECRETKEY = "${realbase64_secretkey_64}"
+SERVICE_REALBASE64_VAULTKEY = "${realbase64_vaultkey}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

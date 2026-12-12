@@ -1,0 +1,21 @@
+[variables]
+main_domain = "${domain}"
+password_postgresql = "${password:32}"
+user_postgresql = "${username}"
+neonprometheus_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "neon-proxy"
+port = 80
+host = "${main_domain}"
+
+[[config.domains]]
+serviceName = "neon-proxy"
+port = 2112
+host = "${neonprometheus_domain}"
+
+[config.env]
+SERVICE_PASSWORD_POSTGRESQL = "${password_postgresql}"
+SERVICE_USER_POSTGRESQL = "${user_postgresql}"

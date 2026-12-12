@@ -1,0 +1,20 @@
+[variables]
+main_domain = "${domain}"
+password_database_64 = "${password:64}"
+password_admin = "${password:32}"
+user_admin = "${username}"
+user_database = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "keycloak"
+port = 8080
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_64_DATABASE = "${password_database_64}"
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_URL_KEYCLOAK = "https://${main_domain}"
+SERVICE_USER_ADMIN = "${user_admin}"
+SERVICE_USER_DATABASE = "${user_database}"

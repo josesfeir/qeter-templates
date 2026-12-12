@@ -1,0 +1,18 @@
+{
+  "id": "dozzle-with-auth",
+  "name": "Dozzle with Auth",
+  "version": "v11.4.3",
+  "description": "Dozzle is a simple and lightweight web UI for Docker logs.",
+  "logo": "dozzle.svg",
+  "links": {
+    "github": "",
+    "website": "https://dozzle.dev/",
+    "docs": "https://dozzle.dev/"
+  },
+  "tags": [
+    "dozzle",
+    "docker",
+    "logs",
+    "web-ui"
+  ]
+}

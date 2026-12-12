@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_gowa = "${password:32}"
+user_gowa = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "gowa"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_GOWA = "${password_gowa}"
+SERVICE_USER_GOWA = "${user_gowa}"
+WHATSAPP_WEBHOOK = ""
+WHATSAPP_WEBHOOK_SECRET = ""

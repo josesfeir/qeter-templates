@@ -1,0 +1,15 @@
+{
+  "id": "organizr",
+  "name": "Organizr",
+  "version": "latest",
+  "description": "Homelab Services Organizer",
+  "logo": "organizr.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.organizr.app/",
+    "docs": "https://docs.organizr.app/"
+  },
+  "tags": [
+    "tool"
+  ]
+}

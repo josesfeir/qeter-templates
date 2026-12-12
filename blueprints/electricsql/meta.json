@@ -1,0 +1,19 @@
+{
+  "id": "electricsql",
+  "name": "Electricsql",
+  "version": "1.8.1",
+  "description": "Sync shape-based subsets of your Postgres data over HTTP.",
+  "logo": "electricsql.svg",
+  "links": {
+    "github": "",
+    "website": "https://electric-sql.com/docs/guides/deployment",
+    "docs": "https://electric-sql.com/docs/guides/deployment"
+  },
+  "tags": [
+    "electric",
+    "electricsql",
+    "realtime",
+    "sync",
+    "postgresql"
+  ]
+}

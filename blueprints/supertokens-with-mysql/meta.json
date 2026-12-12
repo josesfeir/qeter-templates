@@ -1,0 +1,20 @@
+{
+  "id": "supertokens-with-mysql",
+  "name": "Supertokens with Mysql",
+  "version": "10.1.4",
+  "description": "An open-source authentication solution that simplifies the implementation of secure user authentication and session management for web and mobile applications.",
+  "logo": "supertokens.svg",
+  "links": {
+    "github": "",
+    "website": "https://supertokens.com/docs/guides",
+    "docs": "https://supertokens.com/docs/guides"
+  },
+  "tags": [
+    "supertokens",
+    "login",
+    "authentication",
+    "authorization",
+    "oauth",
+    "user-management"
+  ]
+}

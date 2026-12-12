@@ -1,0 +1,14 @@
+[variables]
+main_domain = "${domain}"
+password_encryption = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "n8n"
+port = 5678
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_ENCRYPTION = "${password_encryption}"
+SERVICE_URL_N8N = "https://${main_domain}"

@@ -1,0 +1,20 @@
+{
+  "id": "flowise-with-databases",
+  "name": "Flowise with Databases",
+  "version": "3.1.3",
+  "description": "Flowise is an open source low-code tool for developers to build customized LLM orchestration flows & AI agents. Also deploys Redis, Postgres and other services.",
+  "logo": "flowise.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.flowiseai.com/",
+    "docs": "https://docs.flowiseai.com/"
+  },
+  "tags": [
+    "lowcode",
+    "nocode",
+    "ai",
+    "llm",
+    "openai",
+    "anthropic"
+  ]
+}

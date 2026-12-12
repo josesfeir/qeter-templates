@@ -1,0 +1,20 @@
+{
+  "id": "ollama-with-open-webui",
+  "name": "Ollama with Open Webui",
+  "version": "0.40.16",
+  "description": "Ollama with Open Web UI integrates AI model deployment with a user-friendly interface.",
+  "logo": "ollama.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.openwebui.com",
+    "docs": "https://docs.openwebui.com"
+  },
+  "tags": [
+    "ollama",
+    "ai",
+    "models",
+    "deployment",
+    "open-web-ui",
+    "integration"
+  ]
+}

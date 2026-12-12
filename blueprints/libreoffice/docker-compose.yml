@@ -1,0 +1,20 @@
+# Imported from Coolify (Apache-2.0): templates/compose/libreoffice.yaml
+services:
+  libreoffice:
+    image: lscr.io/linuxserver/libreoffice:25.8.7
+    environment:
+    - PUID=${PUID:-1000}
+    - PGID=${PGID:-1000}
+    - TZ=${TZ:-Etc/UTC}
+    volumes:
+    - libreoffice-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://localhost:3000
+      interval: 30s
+      timeout: 10s
+      retries: 3

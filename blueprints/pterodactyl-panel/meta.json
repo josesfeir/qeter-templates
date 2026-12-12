@@ -1,0 +1,19 @@
+{
+  "id": "pterodactyl-panel",
+  "name": "Pterodactyl Panel",
+  "version": "11.8",
+  "description": "Pterodactyl is a free, open-source game server management panel",
+  "logo": "pterodactyl.png",
+  "links": {
+    "github": "",
+    "website": "https://pterodactyl.io/",
+    "docs": "https://pterodactyl.io/"
+  },
+  "tags": [
+    "game",
+    "game server",
+    "management",
+    "panel",
+    "minecraft"
+  ]
+}

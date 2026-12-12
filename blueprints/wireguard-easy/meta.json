@@ -1,0 +1,18 @@
+{
+  "id": "wireguard-easy",
+  "name": "Wireguard Easy",
+  "version": "15.5.0",
+  "description": "The easiest way to run WireGuard VPN + Web-based Admin UI.",
+  "logo": "wireguard.svg",
+  "links": {
+    "github": "",
+    "website": "https://wg-easy.github.io/wg-easy/latest/",
+    "docs": "https://wg-easy.github.io/wg-easy/latest/"
+  },
+  "tags": [
+    "wireguard",
+    "vpn",
+    "web",
+    "admin"
+  ]
+}

@@ -1,0 +1,8 @@
+[variables]
+
+[config]
+
+[config.env]
+KEY = ""
+SYSTEM_NAME = ""
+TOKEN = ""

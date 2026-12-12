@@ -1,0 +1,23 @@
+[variables]
+main_domain = "${domain}"
+password_jwt_64 = "${password:64}"
+password_admin = "${password:32}"
+password_postgres = "${password:32}"
+realbase64_credentials_32 = "${base64:24}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "mcphub"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+OPENAI_API_KEY = ""
+SERVICE_PASSWORD_64_JWT = "${password_jwt_64}"
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_REALBASE64_32_CREDENTIALS = "${realbase64_credentials_32}"
+SERVICE_URL_MCPHUB = "https://${main_domain}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

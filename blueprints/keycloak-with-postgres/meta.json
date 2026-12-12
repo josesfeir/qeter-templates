@@ -1,0 +1,20 @@
+{
+  "id": "keycloak-with-postgres",
+  "name": "Keycloak with Postgres",
+  "version": "26.8",
+  "description": "Keycloak is an open-source Identity and Access Management tool.",
+  "logo": "keycloak.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.keycloak.org",
+    "docs": "https://www.keycloak.org"
+  },
+  "tags": [
+    "keycloak",
+    "identity",
+    "access",
+    "management",
+    "iam",
+    "authentication"
+  ]
+}

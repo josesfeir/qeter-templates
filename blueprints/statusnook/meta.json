@@ -1,0 +1,20 @@
+{
+  "id": "statusnook",
+  "name": "Statusnook",
+  "version": "latest",
+  "description": "Effortlessly deploy a status page and start monitoring endpoints in minutes",
+  "logo": "statusnook.svg",
+  "links": {
+    "github": "",
+    "website": "https://statusnook.com",
+    "docs": "https://statusnook.com"
+  },
+  "tags": [
+    "go",
+    "html",
+    "monitoring",
+    "sqlite",
+    "self",
+    "hosted"
+  ]
+}

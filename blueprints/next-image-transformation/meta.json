@@ -1,0 +1,18 @@
+{
+  "id": "next-image-transformation",
+  "name": "Next Image Transformation",
+  "version": "0.0.3",
+  "description": "Drop-in replacement for Vercel's Nextjs image optimization service.",
+  "logo": "coolify-logo.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/coollabsio/next-image-transformation",
+    "docs": "https://github.com/coollabsio/next-image-transformation"
+  },
+  "tags": [
+    "nextjs",
+    "image",
+    "transformation",
+    "service"
+  ]
+}

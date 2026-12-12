@@ -1,0 +1,20 @@
+{
+  "id": "n8n-with-postgres-and-worker",
+  "name": "N8n with Postgres and Worker",
+  "version": "2.47.7",
+  "description": "n8n is an extendable workflow automation tool with queue mode and workers.",
+  "logo": "n8n.png",
+  "links": {
+    "github": "",
+    "website": "https://n8n.io",
+    "docs": "https://n8n.io"
+  },
+  "tags": [
+    "n8n",
+    "workflow",
+    "automation",
+    "open",
+    "source",
+    "low"
+  ]
+}

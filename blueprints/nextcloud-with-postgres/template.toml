@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_postgres = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "nextcloud"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

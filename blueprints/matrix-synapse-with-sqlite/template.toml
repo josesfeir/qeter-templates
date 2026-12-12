@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_admin = "${password:32}"
+user_admin = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "synapse"
+port = 8008
+host = "${main_domain}"
+
+[config.env]
+ENABLE_REGISTRATION = ""
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_URL_SYNAPSE = "https://${main_domain}"
+SERVICE_USER_ADMIN = "${user_admin}"

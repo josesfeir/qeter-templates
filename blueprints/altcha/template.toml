@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_altcha = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "altcha"
+port = 8080
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_ALTCHA = "${password_altcha}"

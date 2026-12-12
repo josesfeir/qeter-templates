@@ -1,0 +1,20 @@
+{
+  "id": "executor",
+  "name": "Executor",
+  "version": "-1.6.10}",
+  "description": "Self-hosted AI agent integrations and code execution server.",
+  "logo": "executor.png",
+  "links": {
+    "github": "",
+    "website": "https://executor.sh/docs/hosted/docker",
+    "docs": "https://executor.sh/docs/hosted/docker"
+  },
+  "tags": [
+    "executor",
+    "ai",
+    "agents",
+    "mcp",
+    "automation",
+    "development"
+  ]
+}

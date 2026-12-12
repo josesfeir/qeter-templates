@@ -1,0 +1,20 @@
+{
+  "id": "jean",
+  "name": "Jean",
+  "version": "-v1.0.16}",
+  "description": "Open-source desktop and server client for orchestrating AI coding agents.",
+  "logo": "jean.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/coollabsio/jean/blob/main/docs/headless-server.md",
+    "docs": "https://github.com/coollabsio/jean/blob/main/docs/headless-server.md"
+  },
+  "tags": [
+    "jean",
+    "ai",
+    "coding",
+    "agents",
+    "development",
+    "git"
+  ]
+}

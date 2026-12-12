@@ -1,0 +1,30 @@
+[variables]
+main_domain = "${domain}"
+base64_jwt_128 = "${base64:96}"
+hex_encryptionkey_64 = "${hash:64}"
+hex_storageencryptionkey_64 = "${hash:64}"
+password_meilisearch = "${password:32}"
+password_postgres = "${password:32}"
+password_valkey = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "open-archiver"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_BASE64_128_JWT = "${base64_jwt_128}"
+SERVICE_HEX_64_ENCRYPTIONKEY = "${hex_encryptionkey_64}"
+SERVICE_HEX_64_STORAGEENCRYPTIONKEY = "${hex_storageencryptionkey_64}"
+SERVICE_PASSWORD_MEILISEARCH = "${password_meilisearch}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_PASSWORD_VALKEY = "${password_valkey}"
+SERVICE_USER_POSTGRES = "${user_postgres}"
+STORAGE_S3_ACCESS_KEY_ID = ""
+STORAGE_S3_BUCKET = ""
+STORAGE_S3_ENDPOINT = ""
+STORAGE_S3_REGION = ""
+STORAGE_S3_SECRET_ACCESS_KEY = ""

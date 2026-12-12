@@ -1,0 +1,38 @@
+# Imported from Coolify (Apache-2.0): templates/compose/freshrss-with-postgresql.yaml
+services:
+  freshrss:
+    image: freshrss/freshrss:1.30.4
+    environment:
+    - CRON_MIN=${CRON_MIN:-1,31}
+    - POSTGRES_DB=${POSTGRESQL_DATABASE:-freshrss}
+    - POSTGRES_USER=${SERVICE_USER_POSTGRESQL}
+    - POSTGRES_PASSWORD=${SERVICE_PASSWORD_POSTGRESQL}
+    - POSTGRES_HOST=freshrss-db
+    volumes:
+    - freshrss-data:/var/www/FreshRSS/data
+    - freshrss-extensions:/var/www/FreshRSS/extensions
+    depends_on:
+      freshrss-db:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - bash -c ':> /dev/tcp/127.0.0.1/80' || exit 1
+      interval: 5s
+      timeout: 20s
+      retries: 3
+  freshrss-db:
+    image: postgres:18
+    volumes:
+    - freshrss-postgresql-data:/var/lib/postgresql
+    environment:
+    - POSTGRES_USER=${SERVICE_USER_POSTGRESQL}
+    - POSTGRES_PASSWORD=${SERVICE_PASSWORD_POSTGRESQL}
+    - POSTGRES_DB=${POSTGRESQL_DATABASE:-freshrss}
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10

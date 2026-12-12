@@ -1,0 +1,17 @@
+# Imported from Coolify (Apache-2.0): templates/compose/sessy.yaml
+services:
+  sessy:
+    image: ghcr.io/marckohlbrugge/sessy:main
+    environment:
+    - SECRET_KEY_BASE=$SERVICE_HEX_64_SESSYSECRET
+    - HTTP_AUTH_USERNAME=$SERVICE_USER_SESSY
+    - HTTP_AUTH_PASSWORD=$SERVICE_PASSWORD_SESSY
+    volumes:
+    - sessy-data:/rails/storage
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - curl -sf http://127.0.0.1:80 || [ $? -eq 22 ]
+      interval: 5s
+      timeout: 10s
+      retries: 10

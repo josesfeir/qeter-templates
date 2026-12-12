@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_token = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "proxyscotch"
+port = 9159
+host = "${main_domain}"
+
+[config.env]
+BANNED_DESTS = ""
+BANNED_OUTPUTS = ""
+SERVICE_PASSWORD_TOKEN = "${password_token}"

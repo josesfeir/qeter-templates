@@ -1,0 +1,19 @@
+{
+  "id": "libreoffice",
+  "name": "Libreoffice",
+  "version": "25.8.7",
+  "description": "LibreOffice is a free and powerful office suite.",
+  "logo": "libreoffice.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.linuxserver.io/images/docker-libreoffice/",
+    "docs": "https://docs.linuxserver.io/images/docker-libreoffice/"
+  },
+  "tags": [
+    "office",
+    "document",
+    "spreadsheet",
+    "presentation",
+    "open-source"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "vert",
+  "name": "Vert",
+  "version": "latest",
+  "description": "The next-generation file converter. Open source, fully local and free forever.",
+  "logo": "vert.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/VERT-sh/VERT",
+    "docs": "https://github.com/VERT-sh/VERT"
+  },
+  "tags": [
+    "converter",
+    "file",
+    "documents",
+    "files",
+    "ffmpeg",
+    "wasm"
+  ]
+}

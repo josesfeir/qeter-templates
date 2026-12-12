@@ -1,0 +1,16 @@
+{
+  "id": "vikunja-with-postgresql",
+  "name": "Vikunja with Postgresql",
+  "version": "2.8.0",
+  "description": "The open-source, self-hostable to-do app. Organize everything, on all platforms.",
+  "logo": "vikunja.svg",
+  "links": {
+    "github": "",
+    "website": "https://vikunja.io",
+    "docs": "https://vikunja.io"
+  },
+  "tags": [
+    "productivity",
+    "todo"
+  ]
+}

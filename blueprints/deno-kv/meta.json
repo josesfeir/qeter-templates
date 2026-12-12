@@ -1,0 +1,18 @@
+{
+  "id": "deno-kv",
+  "name": "Deno Kv",
+  "version": "0.14.0",
+  "description": "The Denoland key-value database",
+  "logo": "deno-kv.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.deno.com/deploy/kv/manual/",
+    "docs": "https://docs.deno.com/deploy/kv/manual/"
+  },
+  "tags": [
+    "deno",
+    "kv",
+    "key-value",
+    "database"
+  ]
+}

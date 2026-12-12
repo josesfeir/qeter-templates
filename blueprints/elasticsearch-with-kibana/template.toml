@@ -1,0 +1,24 @@
+[variables]
+main_domain = "${domain}"
+password_elasticsearch = "${password:32}"
+password_kibana = "${password:32}"
+password_xpackencryptedsavedobjects = "${password:32}"
+password_xpackreporting = "${password:32}"
+password_xpacksecurity = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "kibana"
+port = 5601
+host = "${main_domain}"
+
+[config.env]
+ELASTICSEARCH_SERVICEACCOUNTTOKEN = ""
+SERVICE_FQDN_KIBANA = "${main_domain}"
+SERVICE_PASSWORD_ELASTICSEARCH = "${password_elasticsearch}"
+SERVICE_PASSWORD_KIBANA = "${password_kibana}"
+SERVICE_PASSWORD_XPACKENCRYPTEDSAVEDOBJECTS = "${password_xpackencryptedsavedobjects}"
+SERVICE_PASSWORD_XPACKREPORTING = "${password_xpackreporting}"
+SERVICE_PASSWORD_XPACKSECURITY = "${password_xpacksecurity}"
+SERVICE_URL_KIBANA = "https://${main_domain}"

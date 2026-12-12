@@ -1,0 +1,18 @@
+{
+  "id": "imgcompress",
+  "name": "Imgcompress",
+  "version": "1.0.0",
+  "description": "Offline image compression, conversion, and AI background removal for Docker homelabs.",
+  "logo": "imgcompress.png",
+  "links": {
+    "github": "",
+    "website": "https://imgcompress.karimzouine.com",
+    "docs": "https://imgcompress.karimzouine.com"
+  },
+  "tags": [
+    "compress",
+    "photo",
+    "server",
+    "metadata"
+  ]
+}

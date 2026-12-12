@@ -1,0 +1,52 @@
+# Imported from Coolify (Apache-2.0): templates/compose/superset-with-postgresql.yaml
+services:
+  superset:
+    image: amancevice/superset:6.1.0
+    environment:
+    - SECRET_KEY=${SERVICE_BASE64_64_SUPERSETSECRETKEY}
+    - MAPBOX_API_KEY=${MAPBOX_API_KEY}
+    - POSTGRES_USER=${SERVICE_USER_POSTGRES}
+    - POSTGRES_PASSWORD=${SERVICE_PASSWORD_POSTGRES}
+    - POSTGRES_DB=${POSTGRES_DB:-superset-db}
+    - REDIS_PASSWORD=${SERVICE_PASSWORD_REDIS}
+    volumes:
+    - ../files/superset/superset_config.py:/etc/superset/superset_config.py
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://127.0.0.1:8088/health
+      interval: 5s
+      timeout: 20s
+      retries: 10
+  postgres:
+    image: postgres:18
+    environment:
+    - POSTGRES_USER=${SERVICE_USER_POSTGRES}
+    - POSTGRES_PASSWORD=${SERVICE_PASSWORD_POSTGRES}
+    - POSTGRES_DB=${POSTGRES_DB:-superset-db}
+    volumes:
+    - superset_postgres_data:/var/lib/postgresql
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}
+      interval: 5s
+      timeout: 20s
+      retries: 10
+  redis:
+    image: redis:8
+    volumes:
+    - superset_redis_data:/data
+    command: redis-server --requirepass ${SERVICE_PASSWORD_REDIS}
+    healthcheck:
+      test: redis-cli ping
+      interval: 5s
+      timeout: 20s
+      retries: 10

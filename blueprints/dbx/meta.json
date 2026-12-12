@@ -1,0 +1,19 @@
+{
+  "id": "dbx",
+  "name": "Dbx",
+  "version": "-0.6.75}",
+  "description": "Lightweight database client supporting more than 90 databases.",
+  "logo": "dbx.png",
+  "links": {
+    "github": "",
+    "website": "https://dbxio.com/en/docs/getting-started",
+    "docs": "https://dbxio.com/en/docs/getting-started"
+  },
+  "tags": [
+    "database",
+    "sql",
+    "client",
+    "management",
+    "development"
+  ]
+}

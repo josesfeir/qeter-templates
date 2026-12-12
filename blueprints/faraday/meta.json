@@ -1,0 +1,17 @@
+{
+  "id": "faraday",
+  "name": "Faraday",
+  "version": "18.7",
+  "description": "Faraday is a powerful, open-source, web-based vulnerability management tool.",
+  "logo": "faraday.png",
+  "links": {
+    "github": "",
+    "website": "https://faradaysec.com/",
+    "docs": "https://faradaysec.com/"
+  },
+  "tags": [
+    "vulnerability",
+    "management",
+    "tool"
+  ]
+}

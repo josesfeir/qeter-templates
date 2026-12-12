@@ -1,0 +1,40 @@
+[variables]
+main_domain = "${domain}"
+password_ossjwt_64 = "${password:64}"
+password_turn_64 = "${password:64}"
+password_minio = "${password:32}"
+password_postgres = "${password:32}"
+password_redis = "${password:32}"
+user_minio = "${username}"
+user_postgres = "${username}"
+api_domain = "${domain}"
+ui_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "minio"
+port = 9000
+host = "${main_domain}"
+
+[[config.domains]]
+serviceName = "api"
+port = 8000
+host = "${api_domain}"
+
+[[config.domains]]
+serviceName = "ui"
+port = 3010
+host = "${ui_domain}"
+
+[config.env]
+SERVICE_FQDN_API = "${api_domain}"
+SERVICE_PASSWORD_64_OSSJWT = "${password_ossjwt_64}"
+SERVICE_PASSWORD_64_TURN = "${password_turn_64}"
+SERVICE_PASSWORD_MINIO = "${password_minio}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_PASSWORD_REDIS = "${password_redis}"
+SERVICE_URL_API = "https://${api_domain}"
+SERVICE_URL_MINIO_9000 = "https://${main_domain}"
+SERVICE_USER_MINIO = "${user_minio}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

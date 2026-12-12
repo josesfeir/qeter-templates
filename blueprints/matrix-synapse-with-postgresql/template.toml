@@ -1,0 +1,23 @@
+[variables]
+main_domain = "${domain}"
+password_admin = "${password:32}"
+password_postgresql = "${password:32}"
+user_admin = "${username}"
+user_postgresql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "synapse"
+port = 8008
+host = "${main_domain}"
+
+[config.env]
+ENABLE_REGISTRATION = ""
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_PASSWORD_POSTGRESQL = "${password_postgresql}"
+SERVICE_URL_SYNAPSE = "https://${main_domain}"
+SERVICE_USER_ADMIN = "${user_admin}"
+SERVICE_USER_POSTGRESQL = "${user_postgresql}"
+SYNAPSE_REPORT_STATS = ""
+SYNAPSE_SERVER_NAME = ""

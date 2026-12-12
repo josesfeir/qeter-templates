@@ -1,0 +1,14 @@
+[variables]
+main_domain = "${domain}"
+password_postgres = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "zammad"
+port = 8080
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_ZAMMAD = "${main_domain}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"

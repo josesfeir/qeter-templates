@@ -1,0 +1,15 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft",
+  "version": "2026.11.0",
+  "description": "Minecraft Server that will automatically download selected version at startup.",
+  "logo": "minecraft.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/itzg/docker-minecraft-server",
+    "docs": "https://github.com/itzg/docker-minecraft-server"
+  },
+  "tags": [
+    "minecraft"
+  ]
+}

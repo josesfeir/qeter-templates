@@ -1,0 +1,20 @@
+{
+  "id": "uptime-kuma-with-mysql",
+  "name": "Uptime Kuma with Mysql",
+  "version": "2",
+  "description": "Uptime Kuma is a monitoring tool for tracking the status and performance of your applications in real-time.",
+  "logo": "uptime-kuma.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/louislam/uptime-kuma",
+    "docs": "https://github.com/louislam/uptime-kuma"
+  },
+  "tags": [
+    "monitoring",
+    "status",
+    "performance",
+    "web",
+    "services",
+    "applications"
+  ]
+}

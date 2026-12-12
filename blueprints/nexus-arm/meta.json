@@ -1,0 +1,20 @@
+{
+  "id": "nexus-arm",
+  "name": "Nexus Arm",
+  "version": "3.77.2",
+  "description": "Open source Universal Repository Manager (ARM version, community edition), default credentials: admin/admin123",
+  "logo": "nexus.png",
+  "links": {
+    "github": "",
+    "website": "https://help.sonatype.com/en/sonatype-nexus-repository.html",
+    "docs": "https://help.sonatype.com/en/sonatype-nexus-repository.html"
+  },
+  "tags": [
+    "repository",
+    "manager",
+    "open source",
+    "docker",
+    "docker",
+    "registry"
+  ]
+}

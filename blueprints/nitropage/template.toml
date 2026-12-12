@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+base64_salt = "${base64:24}"
+password_session_64 = "${password:64}"
+
+[config]
+
+[[config.domains]]
+serviceName = "nitropage"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_BASE64_SALT = "${base64_salt}"
+SERVICE_PASSWORD_64_SESSION = "${password_session_64}"

@@ -1,0 +1,20 @@
+{
+  "id": "pocket-id-with-postgresql",
+  "name": "Pocket Id with Postgresql",
+  "version": "v2.19",
+  "description": "A simple and secure OIDC provider with passkey authentication",
+  "logo": "pocketid-logo.png",
+  "links": {
+    "github": "",
+    "website": "https://pocket-id.org/docs/setup/installation",
+    "docs": "https://pocket-id.org/docs/setup/installation"
+  },
+  "tags": [
+    "identity",
+    "oidc",
+    "oauth",
+    "passkey",
+    "webauthn",
+    "authentication"
+  ]
+}

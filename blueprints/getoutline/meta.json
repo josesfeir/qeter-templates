@@ -1,0 +1,16 @@
+{
+  "id": "getoutline",
+  "name": "Getoutline",
+  "version": "1.13.0",
+  "description": "Your team’s knowledge base",
+  "logo": "getoutline.jpeg",
+  "links": {
+    "github": "",
+    "website": "https://docs.getoutline.com/s/hosting/doc/hosting-outline-nipGaCRBDu",
+    "docs": "https://docs.getoutline.com/s/hosting/doc/hosting-outline-nipGaCRBDu"
+  },
+  "tags": [
+    "knowledge base",
+    "documentation"
+  ]
+}

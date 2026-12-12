@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_linkding = "${password:32}"
+user_linkding = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "linkding-plus"
+port = 9090
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_LINKDING = "${password_linkding}"
+SERVICE_USER_LINKDING = "${user_linkding}"

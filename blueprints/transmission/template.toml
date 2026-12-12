@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_admin = "${password:32}"
+user_admin = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "transmission"
+port = 9091
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_USER_ADMIN = "${user_admin}"

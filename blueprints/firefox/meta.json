@@ -1,0 +1,17 @@
+{
+  "id": "firefox",
+  "name": "Firefox",
+  "version": "v26.09.1",
+  "description": "Fast, private, and self-hosted secure browser for browsing without limits.",
+  "logo": "firefox.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/jlesage/docker-firefox",
+    "docs": "https://github.com/jlesage/docker-firefox"
+  },
+  "tags": [
+    "browser",
+    "web",
+    "privacy"
+  ]
+}

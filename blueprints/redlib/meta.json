@@ -1,0 +1,16 @@
+{
+  "id": "redlib",
+  "name": "Redlib",
+  "version": "latest",
+  "description": "An alternative private front-end to Reddit, with its origins in Libreddit.",
+  "logo": "redlib.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/redlib-org/redlib",
+    "docs": "https://github.com/redlib-org/redlib"
+  },
+  "tags": [
+    "frontend",
+    "feed"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sessy",
+  "name": "Sessy",
+  "version": "main",
+  "description": "Email observability platform for monitoring and analyzing email systems.",
+  "logo": "sessy.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/marckohlbrugge/sessy/blob/main/docs/docker-deployment.md",
+    "docs": "https://github.com/marckohlbrugge/sessy/blob/main/docs/docker-deployment.md"
+  },
+  "tags": [
+    "email",
+    "observability",
+    "monitoring",
+    "analytics"
+  ]
+}

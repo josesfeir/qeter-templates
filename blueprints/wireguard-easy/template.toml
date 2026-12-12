@@ -1,0 +1,16 @@
+[variables]
+main_domain = "${domain}"
+password_admin = "${password:32}"
+user_admin = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "wg-easy"
+port = 51821
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_WIREGUARDEASY = "${main_domain}"
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_USER_ADMIN = "${user_admin}"

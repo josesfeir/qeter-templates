@@ -1,0 +1,16 @@
+# Imported from Coolify (Apache-2.0): templates/compose/mediawiki.yaml
+services:
+  mediawiki:
+    image: mediawiki:1.46.2
+    volumes:
+    - mediawiki-images:/var/www/html/images
+    - mediawiki-sqlite:/var/www/html/data
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:80
+      interval: 5s
+      timeout: 20s
+      retries: 10

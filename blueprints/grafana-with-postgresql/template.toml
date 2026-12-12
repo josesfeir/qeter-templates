@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_grafana = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "grafana"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_GRAFANA = "${main_domain}"
+SERVICE_PASSWORD_GRAFANA = "${password_grafana}"
+SERVICE_URL_GRAFANA = "https://${main_domain}"

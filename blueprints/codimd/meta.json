@@ -1,0 +1,20 @@
+{
+  "id": "codimd",
+  "name": "Codimd",
+  "version": "2.6.1",
+  "description": "Realtime collaborative markdown notes on all platforms",
+  "logo": "codimd.png",
+  "links": {
+    "github": "",
+    "website": "https://hackmd.io/c/codimd-documentation",
+    "docs": "https://hackmd.io/c/codimd-documentation"
+  },
+  "tags": [
+    "markdown",
+    "md",
+    "editor",
+    "opensource",
+    "collaborative",
+    "realtime-collaboration"
+  ]
+}

@@ -1,0 +1,18 @@
+[variables]
+main_domain = "${domain}"
+password_postgres = "${password:32}"
+password_sessionsecret = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "codimd"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_CODIMD = "${main_domain}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_PASSWORD_SESSIONSECRET = "${password_sessionsecret}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

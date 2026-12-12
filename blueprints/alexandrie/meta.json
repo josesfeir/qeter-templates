@@ -1,0 +1,19 @@
+{
+  "id": "alexandrie",
+  "name": "Alexandrie",
+  "version": "v8.14.4",
+  "description": "A powerful Markdown workspace designed for speed, clarity, and creativity.",
+  "logo": "alexandrie.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/Smaug6739/Alexandrie/tree/main/docs",
+    "docs": "https://github.com/Smaug6739/Alexandrie/tree/main/docs"
+  },
+  "tags": [
+    "note-taking",
+    "markdown",
+    "knowledge-management",
+    "personal-wiki",
+    "productivity"
+  ]
+}

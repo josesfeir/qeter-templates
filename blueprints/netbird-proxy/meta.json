@@ -1,0 +1,19 @@
+{
+  "id": "netbird-proxy",
+  "name": "Netbird Proxy",
+  "version": "0.83.1",
+  "description": "NetBird reverse proxy. Expose services of your NetBird network to the internet, with automatic TLS certificates.",
+  "logo": "netbird.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.netbird.io/selfhosted/migration/enable-reverse-proxy",
+    "docs": "https://docs.netbird.io/selfhosted/migration/enable-reverse-proxy"
+  },
+  "tags": [
+    "wireguard",
+    "reverse-proxy",
+    "vpn",
+    "zero-trust-network-access",
+    "open source"
+  ]
+}

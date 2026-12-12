@@ -1,0 +1,19 @@
+[variables]
+main_domain = "${domain}"
+hex_runner_64 = "${hash:64}"
+password_admin = "${password:32}"
+user_admin = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "forgejo"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_FORGEJO = "${main_domain}"
+SERVICE_HEX_64_RUNNER = "${hex_runner_64}"
+SERVICE_PASSWORD_ADMIN = "${password_admin}"
+SERVICE_URL_FORGEJO = "https://${main_domain}"
+SERVICE_USER_ADMIN = "${user_admin}"

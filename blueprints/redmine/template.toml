@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_postgres_64 = "${password:64}"
+password_redmine_64 = "${password:64}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "redmine"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_64_POSTGRES = "${password_postgres_64}"
+SERVICE_PASSWORD_64_REDMINE = "${password_redmine_64}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

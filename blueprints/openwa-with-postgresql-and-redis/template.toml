@@ -1,0 +1,14 @@
+[variables]
+main_domain = "${domain}"
+password_openwa = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "openwa"
+port = 2785
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_OPENWA = "${password_openwa}"
+SERVICE_URL_OPENWA = "https://${main_domain}"

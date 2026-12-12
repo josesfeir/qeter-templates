@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_postgresql = "${password:32}"
+user_postgresql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "forgejo"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_FQDN_FORGEJO = "${main_domain}"
+SERVICE_PASSWORD_POSTGRESQL = "${password_postgresql}"
+SERVICE_URL_FORGEJO = "https://${main_domain}"
+SERVICE_USER_POSTGRESQL = "${user_postgresql}"

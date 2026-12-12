@@ -1,0 +1,19 @@
+{
+  "id": "foundryvtt",
+  "name": "Foundryvtt",
+  "version": "14.370.0",
+  "description": "Foundry Virtual Tabletop is a self-hosted & modern roleplaying platform",
+  "logo": "foundryvtt.png",
+  "links": {
+    "github": "",
+    "website": "https://foundryvtt.com/kb/",
+    "docs": "https://foundryvtt.com/kb/"
+  },
+  "tags": [
+    "foundryvtt",
+    "foundry",
+    "vtt",
+    "ttrpg",
+    "roleplaying"
+  ]
+}

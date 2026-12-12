@@ -1,0 +1,19 @@
+{
+  "id": "drupal-with-postgresql",
+  "name": "Drupal with Postgresql",
+  "version": "11-apache",
+  "description": "Drupal is a free and open-source web content management system written in PHP and distributed under the GNU General Public License.",
+  "logo": "drupal.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.drupal.org/about",
+    "docs": "https://www.drupal.org/about"
+  },
+  "tags": [
+    "cms",
+    "blog",
+    "content",
+    "management",
+    "postgresql"
+  ]
+}

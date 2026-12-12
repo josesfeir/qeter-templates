@@ -1,0 +1,20 @@
+{
+  "id": "superset-with-postgresql",
+  "name": "Superset with Postgresql",
+  "version": "6.1.0",
+  "description": "Modern data exploration and visualization platform (unofficial community docker image)",
+  "logo": "superset.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/amancevice/docker-superset",
+    "docs": "https://github.com/amancevice/docker-superset"
+  },
+  "tags": [
+    "analytics",
+    "bi",
+    "dashboard",
+    "database",
+    "sql",
+    "unofficial"
+  ]
+}

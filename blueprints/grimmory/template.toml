@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_mariadb = "${password:32}"
+password_mariadbroot = "${password:32}"
+user_mariadb = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "grimmory"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MARIADB = "${password_mariadb}"
+SERVICE_PASSWORD_MARIADBROOT = "${password_mariadbroot}"
+SERVICE_USER_MARIADB = "${user_mariadb}"

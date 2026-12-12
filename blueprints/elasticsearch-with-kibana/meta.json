@@ -1,0 +1,20 @@
+{
+  "id": "elasticsearch-with-kibana",
+  "name": "Elasticsearch with Kibana",
+  "version": "9.5.5",
+  "description": "Elastic + Kibana is a Free and Open Source Search, Monitoring, and Visualization Stack",
+  "logo": "elasticsearch.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-kibana-with-docker",
+    "docs": "https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-kibana-with-docker"
+  },
+  "tags": [
+    "elastic",
+    "kibana",
+    "elasticsearch",
+    "search",
+    "visualization",
+    "logging"
+  ]
+}

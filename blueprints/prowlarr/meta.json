@@ -1,0 +1,20 @@
+{
+  "id": "prowlarr",
+  "name": "Prowlarr",
+  "version": "2.7.0.5723-ls168",
+  "description": "Prowlarr⁠ is a indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps.",
+  "logo": "prowlarr.svg",
+  "links": {
+    "github": "",
+    "website": "https://hub.docker.com/r/linuxserver/prowlarr",
+    "docs": "https://hub.docker.com/r/linuxserver/prowlarr"
+  },
+  "tags": [
+    "media",
+    "server",
+    "movies",
+    "tv",
+    "indexer",
+    "torrent"
+  ]
+}

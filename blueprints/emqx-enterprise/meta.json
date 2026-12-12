@@ -1,0 +1,20 @@
+{
+  "id": "emqx-enterprise",
+  "name": "Emqx Enterprise",
+  "version": "6.3.3",
+  "description": "Open-source MQTT broker for IoT, IIoT, and connected vehicles.",
+  "logo": "emqx-enterprise.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.emqx.io/docs/en/latest/deploy/install-docker.html",
+    "docs": "https://www.emqx.io/docs/en/latest/deploy/install-docker.html"
+  },
+  "tags": [
+    "mqtt",
+    "broker",
+    "iot",
+    "messaging",
+    "emqx",
+    "iiot"
+  ]
+}

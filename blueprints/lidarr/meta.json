@@ -1,0 +1,18 @@
+{
+  "id": "lidarr",
+  "name": "Lidarr",
+  "version": "3.1.0.4875-ls40",
+  "description": "Lidarr - a music collection manager for Usenet and BitTorrent users",
+  "logo": "lidarr.svg",
+  "links": {
+    "github": "",
+    "website": "https://hub.docker.com/r/linuxserver/lidarr",
+    "docs": "https://hub.docker.com/r/linuxserver/lidarr"
+  },
+  "tags": [
+    "media",
+    "server",
+    "music",
+    "audio"
+  ]
+}

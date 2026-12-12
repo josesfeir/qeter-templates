@@ -1,0 +1,19 @@
+{
+  "id": "classroomio",
+  "name": "Classroomio",
+  "version": "16-alpine",
+  "description": "Open-source LMS to build and teach courses with lessons, quizzes, certificates, student management, and an AI tutor.",
+  "logo": "classroomio.svg",
+  "links": {
+    "github": "",
+    "website": "https://classroomio.com/docs/self-hosted/coolify",
+    "docs": "https://classroomio.com/docs/self-hosted/coolify"
+  },
+  "tags": [
+    "lms",
+    "education",
+    "courses",
+    "teaching",
+    "e-learning"
+  ]
+}

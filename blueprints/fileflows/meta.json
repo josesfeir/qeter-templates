@@ -1,0 +1,18 @@
+{
+  "id": "fileflows",
+  "name": "Fileflows",
+  "version": "26.10",
+  "description": "FileFlows can drastically reduce your files, up to 90%, saving you space and money. No need to buy more hard drives, just shrink your files and start saving.",
+  "logo": "fileflows.svg",
+  "links": {
+    "github": "",
+    "website": "https://fileflows.com/docs/",
+    "docs": "https://fileflows.com/docs/"
+  },
+  "tags": [
+    "media",
+    "transcode",
+    "convert",
+    "h265"
+  ]
+}

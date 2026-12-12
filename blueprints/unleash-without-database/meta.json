@@ -1,0 +1,19 @@
+{
+  "id": "unleash-without-database",
+  "name": "Unleash without Database",
+  "version": "8.3.1",
+  "description": "Open source feature flag management for enterprises.",
+  "logo": "unleash.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.getunleash.io",
+    "docs": "https://docs.getunleash.io"
+  },
+  "tags": [
+    "unleash",
+    "feature flags",
+    "feature toggles",
+    "ab testing",
+    "open source"
+  ]
+}

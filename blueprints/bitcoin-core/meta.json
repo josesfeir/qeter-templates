@@ -1,0 +1,18 @@
+{
+  "id": "bitcoin-core",
+  "name": "Bitcoin Core",
+  "version": "32",
+  "description": "A self-hosted Bitcoin Core full node.",
+  "logo": "bitcoin.svg",
+  "links": {
+    "github": "",
+    "website": "https://hub.docker.com/r/ruimarinho/bitcoin-core/",
+    "docs": "https://hub.docker.com/r/ruimarinho/bitcoin-core/"
+  },
+  "tags": [
+    "cryptocurrency",
+    "node",
+    "blockchain",
+    "bitcoin"
+  ]
+}

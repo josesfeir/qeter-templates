@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+base64_hermesagent_64 = "${base64:48}"
+password_hermesagent = "${password:32}"
+user_hermesagent = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "hermes-agent"
+port = 9119
+host = "${main_domain}"
+
+[config.env]
+SERVICE_BASE64_64_HERMESAGENT = "${base64_hermesagent_64}"
+SERVICE_PASSWORD_HERMESAGENT = "${password_hermesagent}"
+SERVICE_USER_HERMESAGENT = "${user_hermesagent}"

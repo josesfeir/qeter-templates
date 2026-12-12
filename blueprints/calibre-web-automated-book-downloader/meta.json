@@ -1,0 +1,20 @@
+{
+  "id": "calibre-web-automated-book-downloader",
+  "name": "Calibre Web Automated Book Downloader",
+  "version": "v4.0.8",
+  "description": "An intuitive web interface for searching and requesting book downloads, designed to work seamlessly with Calibre-Web-Automated.",
+  "logo": "calibre-web-automated-with-downloader.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/calibrain/calibre-web-automated-book-downloader",
+    "docs": "https://github.com/calibrain/calibre-web-automated-book-downloader"
+  },
+  "tags": [
+    "calibre",
+    "calibre-web",
+    "ebook",
+    "library",
+    "epub",
+    "ereader"
+  ]
+}

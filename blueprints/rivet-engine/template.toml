@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+base64_token = "${base64:24}"
+
+[config]
+
+[[config.domains]]
+serviceName = "rivet-engine"
+port = 6420
+host = "${main_domain}"
+
+[config.env]
+SERVICE_BASE64_TOKEN = "${base64_token}"

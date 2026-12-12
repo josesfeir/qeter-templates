@@ -1,0 +1,7 @@
+[variables]
+password_terraria = "${password:32}"
+
+[config]
+
+[config.env]
+SERVICE_PASSWORD_TERRARIA = "${password_terraria}"

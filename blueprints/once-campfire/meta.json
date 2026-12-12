@@ -1,0 +1,20 @@
+{
+  "id": "once-campfire",
+  "name": "Once Campfire",
+  "version": "-v1.5.10}",
+  "description": "Super simple group chat, without a subscription.",
+  "logo": "once-campfire.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/basecamp/once-campfire",
+    "docs": "https://github.com/basecamp/once-campfire"
+  },
+  "tags": [
+    "campfire",
+    "chat",
+    "communication",
+    "rails",
+    "once",
+    "basecamp"
+  ]
+}

@@ -1,0 +1,11 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "libreoffice"
+port = 3000
+host = "${main_domain}"
+
+[config.env]

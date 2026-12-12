@@ -1,0 +1,18 @@
+[variables]
+main_domain = "${domain}"
+password_mysql = "${password:32}"
+password_mysqlroot = "${password:32}"
+user_mysql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "gitea"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+MYSQL_DATABASE = ""
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_PASSWORD_MYSQLROOT = "${password_mysqlroot}"
+SERVICE_USER_MYSQL = "${user_mysql}"

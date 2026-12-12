@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "docuseal"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+POSTGRES_DB = ""
+SERVICE_URL_DOCUSEAL = "https://${main_domain}"

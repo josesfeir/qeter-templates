@@ -1,0 +1,17 @@
+{
+  "id": "transmission",
+  "name": "Transmission",
+  "version": "4.1.4",
+  "description": "Fast, easy, and free BitTorrent client.",
+  "logo": "transmission.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.linuxserver.io/images/docker-transmission/",
+    "docs": "https://docs.linuxserver.io/images/docker-transmission/"
+  },
+  "tags": [
+    "bittorrent",
+    "torrent",
+    "peer-to-peer"
+  ]
+}

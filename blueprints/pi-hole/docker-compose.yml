@@ -1,0 +1,14 @@
+# Imported from Coolify (Apache-2.0): templates/compose/pi-hole.yaml
+services:
+  pihole:
+    image: pihole/pihole:2026.11.0
+    environment:
+    - TZ=${TZ:-Europe/London}
+    - FTLCONF_webserver_api_password=${SERVICE_PASSWORD_PIHOLE}
+    - FTLCONF_dns_listeningMode=${FTLCONF_dns_listeningMode:-all}
+    - PIHOLE_DNS_BIND_ADDRESS=${PIHOLE_DNS_BIND_ADDRESS:-127.0.0.1}
+    volumes:
+    - pihole-data:/etc/pihole
+    cap_add:
+    - NET_ADMIN
+    - SYS_TIME

@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_mysql = "${password:32}"
+password_root = "${password:32}"
+user_mysql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "uptime-kuma"
+port = 3001
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_PASSWORD_ROOT = "${password_root}"
+SERVICE_USER_MYSQL = "${user_mysql}"

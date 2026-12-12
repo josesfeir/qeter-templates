@@ -1,0 +1,28 @@
+[variables]
+main_domain = "${domain}"
+password_minio = "${password:32}"
+password_postgres = "${password:32}"
+realbase64_penpot_64 = "${base64:48}"
+user_minio = "${username}"
+user_postgres = "${username}"
+mailpit_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "frontend"
+port = 8080
+host = "${main_domain}"
+
+[[config.domains]]
+serviceName = "mailpit"
+port = 8025
+host = "${mailpit_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MINIO = "${password_minio}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_REALBASE64_64_PENPOT = "${realbase64_penpot_64}"
+SERVICE_URL_FRONTEND_8080 = "https://${main_domain}"
+SERVICE_USER_MINIO = "${user_minio}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

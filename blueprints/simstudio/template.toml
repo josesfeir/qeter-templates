@@ -1,0 +1,34 @@
+[variables]
+main_domain = "${domain}"
+hex_betterauthsecret_64 = "${hash:64}"
+hex_cronsecret_64 = "${hash:64}"
+hex_encryptionkey_64 = "${hash:64}"
+hex_internalapisecret_64 = "${hash:64}"
+password_postgres = "${password:32}"
+user_postgres = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "gateway"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_HEX_64_BETTERAUTHSECRET = "${hex_betterauthsecret_64}"
+SERVICE_HEX_64_CRONSECRET = "${hex_cronsecret_64}"
+SERVICE_HEX_64_ENCRYPTIONKEY = "${hex_encryptionkey_64}"
+SERVICE_HEX_64_INTERNALAPISECRET = "${hex_internalapisecret_64}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_URL_SIMSTUDIO = "https://${main_domain}"
+SERVICE_USER_POSTGRES = "${user_postgres}"
+
+[[config.mounts]]
+filePath = "Caddyfile"
+content = '''
+:3000 {
+  @socket path /socket.io*
+  reverse_proxy @socket http://realtime:3002
+  reverse_proxy http://simstudio:3000
+}
+'''

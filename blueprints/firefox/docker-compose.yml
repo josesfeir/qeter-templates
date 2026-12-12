@@ -1,0 +1,16 @@
+# Imported from Coolify (Apache-2.0): templates/compose/firefox.yaml
+services:
+  firefox:
+    image: jlesage/firefox:v26.09.1
+    volumes:
+    - firefox_config:/config
+    healthcheck:
+      test:
+      - CMD
+      - wget
+      - -q
+      - --spider
+      - http://127.0.0.1:5800/
+      interval: 5s
+      timeout: 20s
+      retries: 10

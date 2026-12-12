@@ -1,0 +1,11 @@
+[variables]
+password_password64 = "${password:32}"
+
+[config]
+
+[config.env]
+BITCOIN_PRINTTOCONSOLE = ""
+BITCOIN_RPCUSER = ""
+BITCOIN_SERVER = ""
+BITCOIN_TXINDEX = ""
+SERVICE_PASSWORD_PASSWORD64 = "${password_password64}"

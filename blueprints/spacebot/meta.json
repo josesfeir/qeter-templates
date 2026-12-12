@@ -1,0 +1,20 @@
+{
+  "id": "spacebot",
+  "name": "Spacebot",
+  "version": "v0.5.0",
+  "description": "An agentic AI system with specialized processes for thinking, working, and remembering.",
+  "logo": "spacebot.png",
+  "links": {
+    "github": "",
+    "website": "https://docs.spacebot.sh/docker",
+    "docs": "https://docs.spacebot.sh/docker"
+  },
+  "tags": [
+    "ai",
+    "agent",
+    "anthropic",
+    "openai",
+    "discord",
+    "slack"
+  ]
+}

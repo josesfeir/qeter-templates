@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_unleash = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "unleash"
+port = 4242
+host = "${main_domain}"
+
+[config.env]
+DATABASE_URL = ""
+SERVICE_PASSWORD_UNLEASH = "${password_unleash}"
+SERVICE_URL_UNLEASH = "https://${main_domain}"

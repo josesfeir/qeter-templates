@@ -1,0 +1,19 @@
+{
+  "id": "altcha",
+  "name": "Altcha",
+  "version": "-1.43.0}",
+  "description": "ALTCHA Sentinel protects websites and APIs from spam, bots, and abuse.",
+  "logo": "altcha.svg",
+  "links": {
+    "github": "",
+    "website": "https://altcha.org/docs/sentinel/install/docker/",
+    "docs": "https://altcha.org/docs/sentinel/install/docker/"
+  },
+  "tags": [
+    "captcha",
+    "anti-spam",
+    "bot protection",
+    "privacy",
+    "security"
+  ]
+}

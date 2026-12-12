@@ -1,0 +1,19 @@
+{
+  "id": "wings",
+  "name": "Wings",
+  "version": "v1.13.5",
+  "description": "The server control plane for Pterodactyl Panel. Written from the ground-up with security, speed, and stability in mind.",
+  "logo": "pterodactyl.png",
+  "links": {
+    "github": "",
+    "website": "https://pterodactyl.io/",
+    "docs": "https://pterodactyl.io/"
+  },
+  "tags": [
+    "game",
+    "game server",
+    "management",
+    "panel",
+    "minecraft"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "buzz",
+  "name": "Buzz",
+  "version": "-0.3.0}",
+  "description": "Self-hostable workspace where humans and AI agents collaborate on a Nostr relay you own.",
+  "logo": "buzz.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/block/buzz",
+    "docs": "https://github.com/block/buzz"
+  },
+  "tags": [
+    "buzz",
+    "chat",
+    "nostr",
+    "agents",
+    "ai",
+    "collaboration"
+  ]
+}

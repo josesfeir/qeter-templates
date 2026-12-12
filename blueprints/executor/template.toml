@@ -1,0 +1,12 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "executor"
+port = 4788
+host = "${main_domain}"
+
+[config.env]
+SERVICE_URL_EXECUTOR_4788 = "https://${main_domain}"

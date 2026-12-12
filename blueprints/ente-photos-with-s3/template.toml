@@ -1,0 +1,48 @@
+[variables]
+main_domain = "${domain}"
+password_jwt_64 = "${password:64}"
+password_minio = "${password:32}"
+password_postgres = "${password:32}"
+realbase64_hash_64 = "${base64:48}"
+realbase64_encryption = "${base64:24}"
+user_minio = "${username}"
+user_postgres = "${username}"
+web_domain = "${domain}"
+albums_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "museum"
+port = 8080
+host = "${main_domain}"
+
+[[config.domains]]
+serviceName = "web"
+port = 3000
+host = "${web_domain}"
+
+[[config.domains]]
+serviceName = "albums"
+port = 3002
+host = "${albums_domain}"
+
+[config.env]
+ENTE_SMTP_EMAIL = ""
+ENTE_SMTP_ENCRYPTION = ""
+ENTE_SMTP_HOST = ""
+ENTE_SMTP_PASSWORD = ""
+ENTE_SMTP_PORT = ""
+ENTE_SMTP_SENDER_NAME = ""
+ENTE_SMTP_USERNAME = ""
+MINIO_SERVER_URL = ""
+SERVICE_PASSWORD_64_JWT = "${password_jwt_64}"
+SERVICE_PASSWORD_MINIO = "${password_minio}"
+SERVICE_PASSWORD_POSTGRES = "${password_postgres}"
+SERVICE_REALBASE64_64_HASH = "${realbase64_hash_64}"
+SERVICE_REALBASE64_ENCRYPTION = "${realbase64_encryption}"
+SERVICE_URL_ALBUMS = "https://${albums_domain}"
+SERVICE_URL_MUSEUM = "https://${main_domain}"
+SERVICE_URL_WEB = "https://${web_domain}"
+SERVICE_USER_MINIO = "${user_minio}"
+SERVICE_USER_POSTGRES = "${user_postgres}"

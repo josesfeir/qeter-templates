@@ -1,0 +1,19 @@
+{
+  "id": "zero",
+  "name": "Zero",
+  "version": "1.12.0",
+  "description": "Query-driven sync engine for TypeScript apps backed by Postgres.",
+  "logo": "zero.svg",
+  "links": {
+    "github": "",
+    "website": "https://zero.rocicorp.dev/docs/deployment",
+    "docs": "https://zero.rocicorp.dev/docs/deployment"
+  },
+  "tags": [
+    "sync",
+    "realtime",
+    "postgres",
+    "typescript",
+    "local-first"
+  ]
+}

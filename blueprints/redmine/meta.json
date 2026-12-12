@@ -1,0 +1,16 @@
+{
+  "id": "redmine",
+  "name": "Redmine",
+  "version": "7-alpine",
+  "description": "Redmine is a flexible project management web application.",
+  "logo": "redmine.svg",
+  "links": {
+    "github": "",
+    "website": "https://www.redmine.org/",
+    "docs": "https://www.redmine.org/"
+  },
+  "tags": [
+    "redmine",
+    "project management"
+  ]
+}

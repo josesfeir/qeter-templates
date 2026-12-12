@@ -1,0 +1,20 @@
+{
+  "id": "openwa-with-postgresql-and-redis",
+  "name": "Openwa with Postgresql and Redis",
+  "version": "0.30.3",
+  "description": "Production OpenWA with PostgreSQL, Redis, and bundled dashboard.",
+  "logo": "openwa.png",
+  "links": {
+    "github": "",
+    "website": "https://github.com/rmyndharis/OpenWA",
+    "docs": "https://github.com/rmyndharis/OpenWA"
+  },
+  "tags": [
+    "whatsapp",
+    "api",
+    "gateway",
+    "messaging",
+    "automation",
+    "webhooks"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "wordpress-with-openlitespeed",
+  "name": "Wordpress with Openlitespeed",
+  "version": "1.9.4-lsphp83",
+  "description": "WordPress served by OpenLiteSpeed, a high-performance web server with built-in LSPHP and HTTP/3.",
+  "logo": "wordpress.svg",
+  "links": {
+    "github": "",
+    "website": "https://openlitespeed.org/kb/",
+    "docs": "https://openlitespeed.org/kb/"
+  },
+  "tags": [
+    "cms",
+    "blog",
+    "wordpress",
+    "openlitespeed",
+    "litespeed",
+    "php"
+  ]
+}

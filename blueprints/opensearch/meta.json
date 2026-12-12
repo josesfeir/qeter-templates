@@ -1,0 +1,20 @@
+{
+  "id": "opensearch",
+  "name": "Opensearch",
+  "version": "3.10.1",
+  "description": "OpenSearch is an open-source search and analytics engine.",
+  "logo": "opensearch.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.opensearch.org/latest",
+    "docs": "https://docs.opensearch.org/latest"
+  },
+  "tags": [
+    "search",
+    "engine",
+    "fulltext",
+    "full",
+    "text",
+    "opensearch"
+  ]
+}

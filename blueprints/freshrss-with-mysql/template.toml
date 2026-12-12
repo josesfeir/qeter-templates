@@ -1,0 +1,15 @@
+[variables]
+main_domain = "${domain}"
+password_mysql = "${password:32}"
+user_mysql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "freshrss"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_USER_MYSQL = "${user_mysql}"

@@ -1,0 +1,20 @@
+{
+  "id": "n8n-with-postgresql",
+  "name": "N8n with Postgresql",
+  "version": "2.47.7",
+  "description": "n8n is an extendable workflow automation tool.",
+  "logo": "n8n.png",
+  "links": {
+    "github": "",
+    "website": "https://n8n.io",
+    "docs": "https://n8n.io"
+  },
+  "tags": [
+    "n8n",
+    "workflow",
+    "automation",
+    "open",
+    "source",
+    "low"
+  ]
+}

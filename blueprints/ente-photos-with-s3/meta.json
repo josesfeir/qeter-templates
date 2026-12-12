@@ -1,0 +1,20 @@
+{
+  "id": "ente-photos-with-s3",
+  "name": "Ente Photos with S3",
+  "version": "613c6a96390d7a624cf30b946955705d632423cc",
+  "description": "Ente Photos is a fully open source, End to End Encrypted alternative to Google Photos and Apple Photos.",
+  "logo": "ente-photos.svg",
+  "links": {
+    "github": "",
+    "website": "https://help.ente.io/self-hosting/installation/compose",
+    "docs": "https://help.ente.io/self-hosting/installation/compose"
+  },
+  "tags": [
+    "photos",
+    "gallery",
+    "backup",
+    "encryption",
+    "privacy",
+    "self-hosted"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "tailscale-client",
+  "name": "Tailscale Client",
+  "version": "v1.104.7",
+  "description": "Tailscale securely connects your devices over the internet using WireGuard.",
+  "logo": "tailscale.svg",
+  "links": {
+    "github": "",
+    "website": "https://tailscale.com/kb",
+    "docs": "https://tailscale.com/kb"
+  },
+  "tags": [
+    "vpn",
+    "wireguard",
+    "remote-access"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "terraria-server",
+  "name": "Terraria Server",
+  "version": "1.4.5.8",
+  "description": "Docker multi-arch Image for Terraria Server.",
+  "logo": "terraria.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/hexlo/terraria-server-docker",
+    "docs": "https://github.com/hexlo/terraria-server-docker"
+  },
+  "tags": [
+    "terraria"
+  ]
+}

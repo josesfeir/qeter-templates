@@ -1,0 +1,20 @@
+# Imported from Coolify (Apache-2.0): templates/compose/prowlarr.yaml
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:2.7.0.5723-ls168
+    environment:
+    - _APP_URL=$SERVICE_URL_PROWLARR
+    - PUID=1000
+    - PGID=1000
+    - TZ=${TZ:-America/Toronto}
+    volumes:
+    - prowlarr-config:/config
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:9696/ping
+      interval: 2s
+      timeout: 10s
+      retries: 15

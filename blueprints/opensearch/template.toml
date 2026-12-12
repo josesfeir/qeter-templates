@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_opensearch = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "opensearch"
+port = 9200
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_OPENSEARCH = "${password_opensearch}"

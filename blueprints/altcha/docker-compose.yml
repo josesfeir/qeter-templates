@@ -1,0 +1,18 @@
+# Imported from Coolify (Apache-2.0): templates/compose/altcha.yaml
+services:
+  altcha:
+    image: ghcr.io/altcha-org/sentinel:${ALTCHA_VERSION:-1.43.0}
+    environment:
+    - DEFAULT_ROOT_PASSWORD=${SERVICE_PASSWORD_ALTCHA}
+    volumes:
+    - altcha-data:/data
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - grep -q ':1F90 ' /proc/net/tcp /proc/net/tcp6
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+volumes:
+  altcha-data: null

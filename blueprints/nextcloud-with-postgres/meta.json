@@ -1,0 +1,19 @@
+{
+  "id": "nextcloud-with-postgres",
+  "name": "Nextcloud with Postgres",
+  "version": "35.0.3",
+  "description": "NextCloud is a self-hosted, open-source platform that provides file storage, collaboration, and communication tools for seamless data management.",
+  "logo": "nextcloud.svg",
+  "links": {
+    "github": "",
+    "website": "https://docs.nextcloud.com",
+    "docs": "https://docs.nextcloud.com"
+  },
+  "tags": [
+    "cloud",
+    "collaboration",
+    "communication",
+    "filestorage",
+    "data"
+  ]
+}

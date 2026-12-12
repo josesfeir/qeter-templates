@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_emqx = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "emqx"
+port = 18083
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_EMQX = "${password_emqx}"

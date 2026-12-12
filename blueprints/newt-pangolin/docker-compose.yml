@@ -1,0 +1,16 @@
+# Imported from Coolify (Apache-2.0): templates/compose/newt-pangolin.yaml
+services:
+  newt:
+    image: fosrl/newt:1.20.0
+    environment:
+    - PANGOLIN_ENDPOINT=${PANGOLIN_ENDPOINT:-https://pangolin.domain.tld}
+    - NEWT_ID=${NEWT_ID:?}
+    - NEWT_SECRET=${NEWT_SECRET:?}
+    healthcheck:
+      test:
+      - CMD
+      - newt
+      - --version
+      interval: 5s
+      timeout: 20s
+      retries: 10

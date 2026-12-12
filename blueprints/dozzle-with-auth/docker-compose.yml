@@ -1,0 +1,17 @@
+# Imported from Coolify (Apache-2.0): templates/compose/dozzle-with-auth.yaml
+services:
+  dozzle:
+    image: amir20/dozzle:v11.4.3
+    environment:
+    - DOZZLE_AUTH_PROVIDER=simple
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    - ../files/data/users.yml:/data/users.yml
+    healthcheck:
+      test:
+      - CMD
+      - /dozzle
+      - healthcheck
+      interval: 3s
+      timeout: 30s
+      retries: 5

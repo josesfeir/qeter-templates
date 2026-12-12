@@ -1,0 +1,13 @@
+[variables]
+main_domain = "${domain}"
+password_pihole = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "pihole"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_PIHOLE = "${password_pihole}"

@@ -1,0 +1,17 @@
+[variables]
+main_domain = "${domain}"
+password_joomla = "${password:32}"
+password_root = "${password:32}"
+user_joomla = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "joomla"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_JOOMLA = "${password_joomla}"
+SERVICE_PASSWORD_ROOT = "${password_root}"
+SERVICE_USER_JOOMLA = "${user_joomla}"

@@ -1,0 +1,19 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "foundryvtt"
+port = 30000
+host = "${main_domain}"
+
+[config.env]
+FOUNDRY_AWS_CONFIG = ""
+FOUNDRY_HOSTNAME = ""
+FOUNDRY_LICENSE_KEY = ""
+FOUNDRY_PASSWORD = ""
+FOUNDRY_RELEASE_URL = ""
+FOUNDRY_ROUTE_PREFIX = ""
+FOUNDRY_USERNAME = ""
+FOUNDRY_WORLD = ""

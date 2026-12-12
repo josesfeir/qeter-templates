@@ -1,0 +1,20 @@
+{
+  "id": "yamtrack-with-postgresql",
+  "name": "Yamtrack with Postgresql",
+  "version": "0.26.3",
+  "description": "Yamtrack is a self hosted media tracker for movies, tv shows, anime, manga, video games and books.",
+  "logo": "yamtrack.svg",
+  "links": {
+    "github": "",
+    "website": "https://github.com/FuzzyGrim/Yamtrack/wiki",
+    "docs": "https://github.com/FuzzyGrim/Yamtrack/wiki"
+  },
+  "tags": [
+    "self-hosted",
+    "automation",
+    "tracker",
+    "media",
+    "movies",
+    "shows"
+  ]
+}

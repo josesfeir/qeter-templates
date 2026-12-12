@@ -1,0 +1,8 @@
+[variables]
+password_rcon = "${password:32}"
+
+[config]
+
+[config.env]
+PORT = ""
+SERVICE_PASSWORD_RCON = "${password_rcon}"

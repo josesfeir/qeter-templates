@@ -1,0 +1,22 @@
+[variables]
+main_domain = "${domain}"
+password_databaseencryptionkey_64 = "${password:64}"
+password_nextauthsecret_64 = "${password:64}"
+password_mysql = "${password:32}"
+password_mysqlroot = "${password:32}"
+user_mysql = "${username}"
+
+[config]
+
+[[config.domains]]
+serviceName = "cap-web"
+port = 3000
+host = "${main_domain}"
+
+[config.env]
+SERVICE_PASSWORD_64_DATABASEENCRYPTIONKEY = "${password_databaseencryptionkey_64}"
+SERVICE_PASSWORD_64_NEXTAUTHSECRET = "${password_nextauthsecret_64}"
+SERVICE_PASSWORD_MYSQL = "${password_mysql}"
+SERVICE_PASSWORD_MYSQLROOT = "${password_mysqlroot}"
+SERVICE_URL_CAP = "https://${main_domain}"
+SERVICE_USER_MYSQL = "${user_mysql}"

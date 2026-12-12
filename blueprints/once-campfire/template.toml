@@ -1,0 +1,16 @@
+[variables]
+main_domain = "${domain}"
+base64_campfire_64 = "${base64:48}"
+
+[config]
+
+[[config.domains]]
+serviceName = "campfire"
+port = 80
+host = "${main_domain}"
+
+[config.env]
+SENTRY_DSN = ""
+SERVICE_BASE64_64_CAMPFIRE = "${base64_campfire_64}"
+VAPID_PRIVATE_KEY = ""
+VAPID_PUBLIC_KEY = ""

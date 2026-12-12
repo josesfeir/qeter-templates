@@ -1,0 +1,12 @@
+[variables]
+main_domain = "${domain}"
+
+[config]
+
+[[config.domains]]
+serviceName = "n8n"
+port = 5678
+host = "${main_domain}"
+
+[config.env]
+SERVICE_URL_N8N = "https://${main_domain}"

@@ -1,0 +1,14 @@
+[variables]
+main_domain = "${domain}"
+password_denokv = "${password:32}"
+
+[config]
+
+[[config.domains]]
+serviceName = "denokv"
+port = 4512
+host = "${main_domain}"
+
+[config.env]
+COOLIFY_VOLUME_APP = ""
+SERVICE_PASSWORD_DENOKV = "${password_denokv}"
