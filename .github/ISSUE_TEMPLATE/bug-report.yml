@@ -21,7 +21,7 @@ body:
     attributes:
       label: Relevant Logs of the Error
       description: |
-        **IMPORTANT:** Go to the logs tab in your Dokploy dashboard and take a screenshot of the error.
+        **IMPORTANT:** Go to the logs tab in your QeterPanel dashboard and take a screenshot of the error.
         Please be clear and include the full error message. You can also paste text logs here.
       placeholder: |
         Please attach a clear screenshot of the error logs from the logs tab.
@@ -58,7 +58,7 @@ body:
       render: bash
       placeholder: |
         Operating System: Ubuntu 20.04
-        Dokploy version: 0.2.2
+        QeterPanel version: 0.31.12
         VPS Provider: DigitalOcean, Hetzner, etc.
         Template Version: [if known]
         Browser: Chrome, Firefox, etc. [if relevant]

@@ -1,227 +1,149 @@
-# Dokploy Open Source Templates
+# Plantillas de QeterPanel
 
-This is the official repository for the Dokploy Open Source Templates.
+Catálogo de aplicaciones de un clic para [QeterPanel](https://github.com/josesfeir/qeterpanel): n8n, WordPress, Supabase, Ghost, Plausible y más de 800 otras. El panel lee este repositorio directo desde GitHub, así que cada plantilla que se agrega aquí aparece sola en todos los paneles.
 
-### How to add a new template
+## Cómo está armada una plantilla
 
+Cada plantilla es una carpeta dentro de `blueprints/` con cuatro archivos:
 
-1. Fork the repository
-2. Create a new branch
-3. Add the template to the `blueprints` folder (`docker-compose.yml`, `template.toml`)
-4. Add the template metadata (name, description, version, logo, links, tags) in a `meta.json` file inside your template folder (`blueprints/<id>/meta.json`) — do NOT edit the root `meta.json` by hand: regenerate it with `node build-scripts/generate-meta.js --output meta.json` (Qeter reads it straight from GitHub)
-5. Add the logo to the template folder
-6. Commit and push your changes
-7. Create a pull request (PR)
-8. Every PR will automatically deploy a preview of the template to Dokploy.
-9. if anyone want to test the template before merging it, you can enter to the preview URL in the PR description, and search the template, click on the Template Card, scroll down and then copy the BASE64 value, and paste in the advanced section of your compose service, in the Import section or optional you can use the preview URL and paste in the
-BASE URL when creating a template.
+| Archivo | Para qué sirve |
+|---|---|
+| `docker-compose.yml` | Los servicios que se levantan |
+| `template.toml` | Dominios, variables de entorno y archivos que se crean al instalar |
+| `meta.json` | Nombre, descripción, versión, logo, enlaces y etiquetas |
+| el logo | La imagen que se ve en el catálogo (svg o png) |
 
-#### Optional
+El `meta.json` de la raíz **no se edita a mano**: se genera a partir de los de cada carpeta.
 
-If you want to run the project locally, you can run the project with the following command:
+## Agregar una plantilla
 
-```bash
-cd app
-pnpm install
-pnpm run dev
-go to http://localhost:5173/
-```
+1. Crea `blueprints/<id>/` (por ejemplo `blueprints/uptime-kuma/`).
+2. Escribe el `docker-compose.yml`:
 
-### Example
+   ```yaml
+   services:
+     uptime-kuma:
+       image: louislam/uptime-kuma:1.23.16
+       restart: unless-stopped
+       expose:
+         - 3001
+       volumes:
+         - kuma-data:/app/data
+   volumes:
+     kuma-data: {}
+   ```
 
-Let's suppose you want to add the [Grafana](https://grafana.com/) template to the repository.
+3. Escribe el `template.toml`:
 
-1. Create a new folder inside the `blueprints` folder named `grafana`
-2. Add the `docker-compose.yml` file to the folder
+   ```toml
+   [variables]
+   main_domain = "${domain}"
 
-```yaml
-services:
-  grafana:
-    image: grafana/grafana-enterprise:9.5.20
-    restart: unless-stopped
-    volumes:
-      - grafana-storage:/var/lib/grafana
-volumes:
-  grafana-storage: {}
-```
-3. Add the `template.toml` file to the folder, this is where we specify the domains, mounts and env variables, to understand more the structure of `template.toml` you can read here [Template.toml structure](#template.toml-structure)
+   [config]
+   [[config.domains]]
+   serviceName = "uptime-kuma"
+   port = 3001
+   host = "${main_domain}"
+   ```
 
-```toml
-[variables]
-main_domain = "${domain}"
+4. Escribe `blueprints/<id>/meta.json`:
 
-[config]
-[[config.domains]]
-serviceName = "grafana"
-port = 3000
-host = "${main_domain}"
+   ```json
+   {
+     "id": "uptime-kuma",
+     "name": "Uptime Kuma",
+     "version": "1.23.16",
+     "description": "Monitor de disponibilidad para tus sitios y servicios.",
+     "logo": "uptime-kuma.svg",
+     "links": {
+       "github": "https://github.com/louislam/uptime-kuma",
+       "website": "https://uptime.kuma.pet/",
+       "docs": "https://github.com/louislam/uptime-kuma/wiki"
+     },
+     "tags": ["monitoring"]
+   }
+   ```
 
+5. Agrega el logo a la carpeta.
+6. Regenera el catálogo y comprueba que todo está bien:
 
-[config.env]
+   ```bash
+   node build-scripts/generate-meta.js --output meta.json
+   node build-scripts/generate-meta.js --check
+   ```
 
-[[config.mounts]]
-```
-4. Add the meta information in `blueprints/<id>/meta.json` (a single JSON object; the root `meta.json` is generated automatically at build time)
+7. Sube los cambios en un pull request.
 
-```json
-{
-  "id": "grafana",
-  "name": "Grafana",
-  "version": "9.5.20",
-  "description": "Grafana is an open source platform for data visualization and monitoring.",
-  "logo": "grafana.svg",
-  "links": {
-    "github": "https://github.com/grafana/grafana",
-    "website": "https://grafana.com/",
-    "docs": "https://grafana.com/docs/"
-  },
-  "tags": [
-    "monitoring"
-  ]
-},
-```
-5. Add the logo to the folder
-6. Commit and push your changes
-7. Create a pull request
+## Reglas para el `docker-compose.yml`
 
-### Template.toml structure
+- Usa `expose` en vez de `ports`: el panel publica el servicio por su dominio, no por un puerto del servidor.
+- No uses `container_name`.
+- No declares redes propias: cada plantilla ya corre en su red aislada.
+- Fija la versión de la imagen (`:1.23.16`, no `:latest`).
+- El `serviceName` del `template.toml` tiene que ser el mismo nombre del servicio en el compose.
 
-Dokploy use a defined structure for the `template.toml` file, we have 4 sections available:
+## El `template.toml` en detalle
 
-1. `variables`: This is where we define the variables that will be used in the `domains`, `env` and `mounts` sections.
-2. `domains`: This is where we define the configuration for the template.
-3. `env`: This is where we define the environment variables for the template.
-4. `mounts`: This is where we define the mounts for the template.
+Tiene dos partes:
 
-- The `variables(Optional)` structure is the following:
+- **`[variables]`** (opcional): valores que reutilizas en el resto del archivo. Se usan con `${nombre}`.
+- **`[config]`**:
+  - `[[config.domains]]`: `serviceName`, `port` y `host` obligatorios; `path` opcional.
+  - `env`: lista de variables de entorno, por ejemplo `["DB_PASSWORD=${db_password}"]`.
+  - `[[config.mounts]]`: archivos que se crean al instalar, con `filePath` y `content`.
 
 ```toml
 [variables]
 main_domain = "${domain}"
-my_domain = "https://my-domain.com"
-my_password = "${password:32}"
-any_helper = "${you-can-use-any-helper}"
-```
+db_password = "${password:32}"
 
-- The `config` structure is the following:
-
-```toml
 [config]
-# Optional sections below
-
-[[config.domains]]
-serviceName = "grafana" # Required
-port = 3000 # Required
-host = "${main_domain}" # Required
-path = "/" # Optional
-
 env = [
-    "AP_HOST=${main_domain}",
-    "AP_API_KEY=${api_key}",
-    "AP_ENCRYPTION_KEY=${encryption_key}",
-    "AP_JWT_SECRET=${jwt_secret}",
-    "AP_POSTGRES_PASSWORD=${postgres_password}"
+  "APP_URL=https://${main_domain}",
+  "DB_PASSWORD=${db_password}",
 ]
 
+[[config.domains]]
+serviceName = "app"
+port = 8080
+host = "${main_domain}"
+
 [[config.mounts]]
-filePath = "/content/file.txt"
+filePath = "/config/settings.json"
 content = """
-My content
+{ "debug": false }
 """
 ```
 
-Important: you can reference any variable in the `domains`, `env` and `mounts` sections. just use the `${variable_name}` syntax, in the case you don't want to define a variable, you can use the `domain`, `base64`, `password`, `hash`, `uuid`, `randomPort`, `timestamp`, `jwt`, `email`, or `username` helpers.
+### Generadores disponibles
 
-### Helpers
+Se pueden usar dentro de `${...}` sin declararlos antes:
 
-We have a few helpers that are very common when creating a template, these are:
+| Generador | Qué produce |
+|---|---|
+| `domain` | Un dominio aleatorio para la app |
+| `password` / `password:32` | Una contraseña aleatoria (largo opcional) |
+| `hash` / `hash:32` | Un hash aleatorio |
+| `base64` / `base64:32` | Bytes aleatorios en base64 (el número son bytes, no caracteres) |
+| `uuid` | Un UUID |
+| `randomPort` | Un puerto libre al azar |
+| `email` / `username` | Un correo o usuario aleatorio |
+| `timestamp`, `timestamps`, `timestampms` | La fecha actual en milisegundos o segundos; acepta una fecha fija, ej. `timestamps:2030-01-01T00:00:00Z` |
+| `jwt:secreto` / `jwt:secreto:payload` | Un JWT firmado con la variable `secreto`, con un payload opcional tomado de otra variable |
 
-- `domain`: This is a helper that will generate a random domain for the template.
-- `base64 or base64:length`: This is a helper that will encode a string to base64 (lenght is the number of bytes to encode not the encoded string length).
-- `password or password:length`: This is a helper that will generate a random password for the template.
-- `hash or hash:length`: This is a helper that will generate a hash for the template
-- `uuid`: This is a helper that will generate a uuid for the template.
-- `randomPort`: This is a helper that will generate a random port for the template.
-- `email`: This is a helper that will generate a random email for the template.
-- `username`: This is a helper that will generate a random username in lowercase for the template.
-- `timestamp`: This is a helper that will generate a timestamp for "now" in milli-second.
-  - `timestampms or timestampms:datetime`: This is a helper that will generate a timestamp in milli-seconds.
-  - `timestamps or timestamps:datetime`: This is a helper that will generate a timestamp in seconds.
-  - `datetime` parameter for `timestamps/timestampms` helpers must be a valid value for javascript new Date() (ie: `timestamps:2030-01-01T00:00:00Z`)
-- `jwt`: This is a helper that will generate a jwt for the template.
-  - `jwt:length`: will generate a random hex string of bytes length. _This should not be used in newer templates_
-  - `jwt:secret_var_name`: will generate a jwt with some default values, secret var name should be the name of the variable holding the secret
-  - `jwt:secret_var_name:payload_var_name`: is the same as above but you can pass partial or full payload for the jwt.
-    Here's a full example
-    ```toml
-    [variables]
-    main_domain = "${domain}"
-    mysecret = "cQsdycq1hDLopQonF6jUTqgQc5WEZTwWLL02J6XJ"
-    mypayload = """
-    {
-      "role": "jwt-tester",
-      "iss": "dokploy-templates",
-      "exp": ${timestamps:2030-01-01T00:00:00Z}
-    }
-    """
-    jwt = "${jwt:mysecret:mypayload}"
-    ```
+## Probar una plantilla
 
+1. Levanta el catálogo en tu computador:
 
+   ```bash
+   cd app
+   pnpm install
+   pnpm run dev
+   ```
 
-## General Requirements when creating a template
+2. Abre http://localhost:5173, busca tu plantilla y copia su configuración en base64.
+3. En QeterPanel crea un servicio Compose, entra a la sección avanzada, busca **Importar**, pega el valor y despliega.
 
-- Don't use this way in your docker compose file:
+## Origen y licencia
 
-```yaml
-services:
-  grafana:
-    image: grafana/grafana-enterprise:9.5.20
-    restart: unless-stopped
-    ports:
-      - 3000:3000
-
-    # Instead use this way:
-    expose:
-      - 3000
-```
-
-- Don't use this way in your template.toml file, make sure to use the same service name as the one in the docker compose file:
-
-```toml
-[config]
-[[config.domains]]
-serviceName = "MyGrafanaService"
-# Instead use this way:
-serviceName = "grafana" # Make sure to use the same service name as the one in the docker compose file
-```
-
-- Don't use container_name in your docker compose file, make sure to use the same service name as the one in the template.toml file:
-
-```yaml
-services:
-  grafana:
-    container_name: grafana # ❌ Remove this
-```
-
-- Don't use dokploy-network in your docker compose file, by default all the templates have this flag enabled https://docs.dokploy.com/docs/core/docker-compose/utilities#isolated-deployments, so by default they have a internal network created, so you don't need to create a new one or use the dokploy-network name.
-
-```yaml
-services:
-  grafana:
-    networks:
-      - dokploy-network # ❌ Remove this or any other network defined
-```
-
-
-- Please before submit a PR, make sure to test the template in your instance, so the maintainers don't spend time trying to figure out what's wrong.
-
-1. Everytime you submit a PR, it will display a Preview Link.
-2. Enter to the Preview Link and search the template you've submitted.
-3. Click on the Template Card, and click the Copy Button in the Base64 Configuration.
-4. Go to your instance, create a new Compose Service, go to Advanced Section -> Scroll Down -> Import Section -> Paste the Base64 Value -> Click on the Import Button
-5. If everything is correct and set, you should see a modal with all the details (Compose File, Environment Variables, Mounts, Domains, etc)
-6. Now you can click on the Deploy Button and wait for the deployment to finish, and try to access to the service, if everything is correct you should access to the service and see the template working.
-
-
-Each template's metadata lives in `blueprints/<id>/meta.json`; the global `meta.json` is generated at build time. Use `node build-scripts/generate-meta.js --check` to validate all template metadata.
+Este catálogo parte de las plantillas de [Dokploy](https://github.com/Dokploy/templates) (licencia MIT), más 127 convertidas desde [Coolify](https://github.com/coollabsio/coolify) (licencia Apache 2.0, marcadas al inicio de sus archivos). Ver [LICENSE](LICENSE).
